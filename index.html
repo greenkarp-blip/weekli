@@ -1,0 +1,1287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Week — Meal & Grocery Dashboard</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InBpbmsiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2ZmOWVjNCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjU1JSIgc3RvcC1jb2xvcj0iI2ZmNmZhOCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNmMjRlOTQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8cmFkaWFsR3JhZGllbnQgaWQ9Imdsb3ciIGN4PSI1MCUiIGN5PSI0MiUiIHI9IjU1JSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmZmZmZmYiIHN0b3Atb3BhY2l0eT0iMC40NSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNmZmZmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPgogICAgPC9yYWRpYWxHcmFkaWVudD4KICAgIDxmaWx0ZXIgaWQ9InNvZnQiIHg9Ii0yMCUiIHk9Ii0yMCUiIHdpZHRoPSIxNDAlIiBoZWlnaHQ9IjE0MCUiPgogICAgICA8ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIyIi8+CiAgICA8L2ZpbHRlcj4KICA8L2RlZnM+CgogIDwhLS0gcm91bmRlZC1zcXVhcmUgYmFja2dyb3VuZCAtLT4KICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgcnk9IjExMiIgZmlsbD0idXJsKCNwaW5rKSIvPgogIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTEyIiByeT0iMTEyIiBmaWxsPSJ1cmwoI2dsb3cpIi8+CgogIDwhLS0gbWFpbiBmb3VyLXBvaW50IHNwYXJrbGUgLS0+CiAgPHBhdGggZD0iTTI1NiA5NgogICAgICAgICAgIEMgMjY4IDE2OCwgMzAwIDIwMCwgMzcyIDIxMgogICAgICAgICAgIEMgMzAwIDIyNCwgMjY4IDI1NiwgMjU2IDMyOAogICAgICAgICAgIEMgMjQ0IDI1NiwgMjEyIDIyNCwgMTQwIDIxMgogICAgICAgICAgIEMgMjEyIDIwMCwgMjQ0IDE2OCwgMjU2IDk2IFoiCiAgICAgICAgZmlsbD0iI2ZmZmZmZiIvPgoKICA8IS0tIHNtYWxsIHNwYXJrbGUgdG9wLXJpZ2h0IC0tPgogIDxwYXRoIGQ9Ik0zNzIgMzAwCiAgICAgICAgICAgQyAzNzggMzMyLCAzOTQgMzQ4LCA0MjYgMzU0CiAgICAgICAgICAgQyAzOTQgMzYwLCAzNzggMzc2LCAzNzIgNDA4CiAgICAgICAgICAgQyAzNjYgMzc2LCAzNTAgMzYwLCAzMTggMzU0CiAgICAgICAgICAgQyAzNTAgMzQ4LCAzNjYgMzMyLCAzNzIgMzAwIFoiCiAgICAgICAgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC45MiIvPgoKICA8IS0tIHRpbnkgc3BhcmtsZSBib3R0b20tbGVmdCAtLT4KICA8cGF0aCBkPSJNMTUwIDMzMAogICAgICAgICAgIEMgMTU0IDM1MCwgMTY0IDM2MCwgMTg0IDM2NAogICAgICAgICAgIEMgMTY0IDM2OCwgMTU0IDM3OCwgMTUwIDM5OAogICAgICAgICAgIEMgMTQ2IDM3OCwgMTM2IDM2OCwgMTE2IDM2NAogICAgICAgICAgIEMgMTM2IDM2MCwgMTQ2IDM1MCwgMTUwIDMzMCBaIgogICAgICAgIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuODUiLz4KPC9zdmc+">
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InBpbmsiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2ZmOWVjNCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjU1JSIgc3RvcC1jb2xvcj0iI2ZmNmZhOCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNmMjRlOTQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8cmFkaWFsR3JhZGllbnQgaWQ9Imdsb3ciIGN4PSI1MCUiIGN5PSI0MiUiIHI9IjU1JSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmZmZmZmYiIHN0b3Atb3BhY2l0eT0iMC40NSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNmZmZmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPgogICAgPC9yYWRpYWxHcmFkaWVudD4KICAgIDxmaWx0ZXIgaWQ9InNvZnQiIHg9Ii0yMCUiIHk9Ii0yMCUiIHdpZHRoPSIxNDAlIiBoZWlnaHQ9IjE0MCUiPgogICAgICA8ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSIyIi8+CiAgICA8L2ZpbHRlcj4KICA8L2RlZnM+CgogIDwhLS0gcm91bmRlZC1zcXVhcmUgYmFja2dyb3VuZCAtLT4KICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgcnk9IjExMiIgZmlsbD0idXJsKCNwaW5rKSIvPgogIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTEyIiByeT0iMTEyIiBmaWxsPSJ1cmwoI2dsb3cpIi8+CgogIDwhLS0gbWFpbiBmb3VyLXBvaW50IHNwYXJrbGUgLS0+CiAgPHBhdGggZD0iTTI1NiA5NgogICAgICAgICAgIEMgMjY4IDE2OCwgMzAwIDIwMCwgMzcyIDIxMgogICAgICAgICAgIEMgMzAwIDIyNCwgMjY4IDI1NiwgMjU2IDMyOAogICAgICAgICAgIEMgMjQ0IDI1NiwgMjEyIDIyNCwgMTQwIDIxMgogICAgICAgICAgIEMgMjEyIDIwMCwgMjQ0IDE2OCwgMjU2IDk2IFoiCiAgICAgICAgZmlsbD0iI2ZmZmZmZiIvPgoKICA8IS0tIHNtYWxsIHNwYXJrbGUgdG9wLXJpZ2h0IC0tPgogIDxwYXRoIGQ9Ik0zNzIgMzAwCiAgICAgICAgICAgQyAzNzggMzMyLCAzOTQgMzQ4LCA0MjYgMzU0CiAgICAgICAgICAgQyAzOTQgMzYwLCAzNzggMzc2LCAzNzIgNDA4CiAgICAgICAgICAgQyAzNjYgMzc2LCAzNTAgMzYwLCAzMTggMzU0CiAgICAgICAgICAgQyAzNTAgMzQ4LCAzNjYgMzMyLCAzNzIgMzAwIFoiCiAgICAgICAgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC45MiIvPgoKICA8IS0tIHRpbnkgc3BhcmtsZSBib3R0b20tbGVmdCAtLT4KICA8cGF0aCBkPSJNMTUwIDMzMAogICAgICAgICAgIEMgMTU0IDM1MCwgMTY0IDM2MCwgMTg0IDM2NAogICAgICAgICAgIEMgMTY0IDM2OCwgMTU0IDM3OCwgMTUwIDM5OAogICAgICAgICAgIEMgMTQ2IDM3OCwgMTM2IDM2OCwgMTE2IDM2NAogICAgICAgICAgIEMgMTM2IDM2MCwgMTQ2IDM1MCwgMTUwIDMzMCBaIgogICAgICAgIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuODUiLz4KPC9zdmc+">
+<meta name="theme-color" content="#ff6fa8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="My Week">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIk15IFdlZWsgXHUyMDE0IE1lYWwgJiBHcm9jZXJ5IiwgInNob3J0X25hbWUiOiAiTXkgV2VlayIsICJzdGFydF91cmwiOiAiLiIsICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLCAiYmFja2dyb3VuZF9jb2xvciI6ICIjZmY2ZmE4IiwgInRoZW1lX2NvbG9yIjogIiNmZjZmYTgiLCAiaWNvbnMiOiBbeyJzcmMiOiAiZGF0YTppbWFnZS9zdmcreG1sO2Jhc2U2NCxQSE4yWnlCNGJXeHVjejBpYUhSMGNEb3ZMM2QzZHk1M015NXZjbWN2TWpBd01DOXpkbWNpSUhkcFpIUm9QU0kxTVRJaUlHaGxhV2RvZEQwaU5URXlJaUIyYVdWM1FtOTRQU0l3SURBZ05URXlJRFV4TWlJK0NpQWdQR1JsWm5NK0NpQWdJQ0E4YkdsdVpXRnlSM0poWkdsbGJuUWdhV1E5SW5CcGJtc2lJSGd4UFNJd0lpQjVNVDBpTUNJZ2VESTlJakVpSUhreVBTSXhJajRLSUNBZ0lDQWdQSE4wYjNBZ2IyWm1jMlYwUFNJd0pTSWdjM1J2Y0MxamIyeHZjajBpSTJabU9XVmpOQ0l2UGdvZ0lDQWdJQ0E4YzNSdmNDQnZabVp6WlhROUlqVTFKU0lnYzNSdmNDMWpiMnh2Y2owaUkyWm1ObVpoT0NJdlBnb2dJQ0FnSUNBOGMzUnZjQ0J2Wm1aelpYUTlJakV3TUNVaUlITjBiM0F0WTI5c2IzSTlJaU5tTWpSbE9UUWlMejRLSUNBZ0lEd3ZiR2x1WldGeVIzSmhaR2xsYm5RK0NpQWdJQ0E4Y21Ga2FXRnNSM0poWkdsbGJuUWdhV1E5SW1kc2IzY2lJR040UFNJMU1DVWlJR041UFNJME1pVWlJSEk5SWpVMUpTSStDaUFnSUNBZ0lEeHpkRzl3SUc5bVpuTmxkRDBpTUNVaUlITjBiM0F0WTI5c2IzSTlJaU5tWm1abVptWWlJSE4wYjNBdGIzQmhZMmwwZVQwaU1DNDBOU0l2UGdvZ0lDQWdJQ0E4YzNSdmNDQnZabVp6WlhROUlqRXdNQ1VpSUhOMGIzQXRZMjlzYjNJOUlpTm1abVptWm1ZaUlITjBiM0F0YjNCaFkybDBlVDBpTUNJdlBnb2dJQ0FnUEM5eVlXUnBZV3hIY21Ga2FXVnVkRDRLSUNBZ0lEeG1hV3gwWlhJZ2FXUTlJbk52Wm5RaUlIZzlJaTB5TUNVaUlIazlJaTB5TUNVaUlIZHBaSFJvUFNJeE5EQWxJaUJvWldsbmFIUTlJakUwTUNVaVBnb2dJQ0FnSUNBOFptVkhZWFZ6YzJsaGJrSnNkWElnYzNSa1JHVjJhV0YwYVc5dVBTSXlJaTgrQ2lBZ0lDQThMMlpwYkhSbGNqNEtJQ0E4TDJSbFpuTStDZ29nSUR3aExTMGdjbTkxYm1SbFpDMXpjWFZoY21VZ1ltRmphMmR5YjNWdVpDQXRMVDRLSUNBOGNtVmpkQ0I0UFNJd0lpQjVQU0l3SWlCM2FXUjBhRDBpTlRFeUlpQm9aV2xuYUhROUlqVXhNaUlnY25nOUlqRXhNaUlnY25rOUlqRXhNaUlnWm1sc2JEMGlkWEpzS0NOd2FXNXJLU0l2UGdvZ0lEeHlaV04wSUhnOUlqQWlJSGs5SWpBaUlIZHBaSFJvUFNJMU1USWlJR2hsYVdkb2REMGlOVEV5SWlCeWVEMGlNVEV5SWlCeWVUMGlNVEV5SWlCbWFXeHNQU0oxY213b0kyZHNiM2NwSWk4K0Nnb2dJRHdoTFMwZ2JXRnBiaUJtYjNWeUxYQnZhVzUwSUhOd1lYSnJiR1VnTFMwK0NpQWdQSEJoZEdnZ1pEMGlUVEkxTmlBNU5nb2dJQ0FnSUNBZ0lDQWdJRU1nTWpZNElERTJPQ3dnTXpBd0lESXdNQ3dnTXpjeUlESXhNZ29nSUNBZ0lDQWdJQ0FnSUVNZ016QXdJREl5TkN3Z01qWTRJREkxTml3Z01qVTJJRE15T0FvZ0lDQWdJQ0FnSUNBZ0lFTWdNalEwSURJMU5pd2dNakV5SURJeU5Dd2dNVFF3SURJeE1nb2dJQ0FnSUNBZ0lDQWdJRU1nTWpFeUlESXdNQ3dnTWpRMElERTJPQ3dnTWpVMklEazJJRm9pQ2lBZ0lDQWdJQ0FnWm1sc2JEMGlJMlptWm1abVppSXZQZ29LSUNBOElTMHRJSE50WVd4c0lITndZWEpyYkdVZ2RHOXdMWEpwWjJoMElDMHRQZ29nSUR4d1lYUm9JR1E5SWswek56SWdNekF3Q2lBZ0lDQWdJQ0FnSUNBZ1F5QXpOemdnTXpNeUxDQXpPVFFnTXpRNExDQTBNallnTXpVMENpQWdJQ0FnSUNBZ0lDQWdReUF6T1RRZ016WXdMQ0F6TnpnZ016YzJMQ0F6TnpJZ05EQTRDaUFnSUNBZ0lDQWdJQ0FnUXlBek5qWWdNemMyTENBek5UQWdNell3TENBek1UZ2dNelUwQ2lBZ0lDQWdJQ0FnSUNBZ1F5QXpOVEFnTXpRNExDQXpOallnTXpNeUxDQXpOeklnTXpBd0lGb2lDaUFnSUNBZ0lDQWdabWxzYkQwaUkyWm1abVptWmlJZ2IzQmhZMmwwZVQwaU1DNDVNaUl2UGdvS0lDQThJUzB0SUhScGJua2djM0JoY210c1pTQmliM1IwYjIwdGJHVm1kQ0F0TFQ0S0lDQThjR0YwYUNCa1BTSk5NVFV3SURNek1Bb2dJQ0FnSUNBZ0lDQWdJRU1nTVRVMElETTFNQ3dnTVRZMElETTJNQ3dnTVRnMElETTJOQW9nSUNBZ0lDQWdJQ0FnSUVNZ01UWTBJRE0yT0N3Z01UVTBJRE0zT0N3Z01UVXdJRE01T0FvZ0lDQWdJQ0FnSUNBZ0lFTWdNVFEySURNM09Dd2dNVE0ySURNMk9Dd2dNVEUySURNMk5Bb2dJQ0FnSUNBZ0lDQWdJRU1nTVRNMklETTJNQ3dnTVRRMklETTFNQ3dnTVRVd0lETXpNQ0JhSWdvZ0lDQWdJQ0FnSUdacGJHdzlJaU5tWm1abVptWWlJRzl3WVdOcGRIazlJakF1T0RVaUx6NEtQQzl6ZG1jKyIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2Uvc3ZnK3htbCIsICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSJ9XX0=">
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     FIREBASE SDK (cloud real-time sync). These CDN scripts are the only
+     new external dependency. They load the modular-compat Firebase v10 SDK.
+     ══════════════════════════════════════════════════════════════════ -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+<style>
+:root{
+  --bg:#f5f1eb;--card:#fff;--ink:#1c1917;--ink2:#57534e;--ink3:#a8a29e;--border:#e7e2db;
+  --office:#e07a5f;--wfh:#4a9e7f;--weekend:#7c6fad;--gym:#d4a373;--accent:#e07a5f;
+  --shadow:0 2px 12px rgba(0,0,0,.07);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;background:var(--ink);position:sticky;top:0;z-index:100;flex-wrap:wrap;gap:10px}
+.nav-title{font-family:'DM Serif Display',serif;color:#fff;font-size:1.1rem}
+.nav-tabs{display:flex;gap:4px;flex-wrap:wrap}
+.nav-tab{padding:6px 14px;border-radius:20px;border:none;cursor:pointer;font-family:inherit;font-size:.78rem;font-weight:500;background:rgba(255,255,255,.12);color:rgba(255,255,255,.7);transition:.2s}
+.nav-tab.active{background:#fff;color:var(--ink);font-weight:600}
+.page{display:none;padding:20px 22px;max-width:1240px;margin:0 auto}
+.page.active{display:block}
+.page-header{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.page-header h2{font-family:'DM Serif Display',serif;font-size:1.45rem}
+.page-header p{color:var(--ink3);font-size:.81rem}
+.btn{border:none;border-radius:8px;padding:8px 16px;font-family:inherit;font-size:.8rem;font-weight:600;cursor:pointer;transition:.15s}
+.btn-primary{background:var(--ink);color:#fff}
+.btn-primary:hover{background:#333}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{filter:brightness(.93)}
+.btn-ghost{background:var(--card);border:1px solid var(--border);color:var(--ink2)}
+.btn-ghost:hover{background:var(--border)}
+
+/* WEEK BANNER */
+.week-banner{background:var(--card);border-radius:12px;padding:12px 16px;box-shadow:var(--shadow);margin-bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.week-banner .wk-label{font-size:.78rem;color:var(--ink3)}
+.week-banner .wk-name{font-family:'DM Serif Display',serif;font-size:1.1rem}
+
+/* TARGET BARS */
+.targets-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.target-card{background:var(--card);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow);flex:1;min-width:150px}
+.target-card .tc-label{font-size:.72rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.05em;font-weight:600;margin-bottom:6px}
+.target-card .tc-val{font-size:1.05rem;font-weight:700}
+.target-card .tc-bar-out{background:var(--border);height:6px;border-radius:10px;margin-top:7px;overflow:hidden}
+.target-card .tc-bar-in{height:6px;border-radius:10px;transition:width .4s}
+
+.prep-box{background:#fffbeb;border:1px solid #f0d878;border-radius:10px;padding:11px 14px;margin-bottom:18px;font-size:.81rem;color:#7a5c00;line-height:1.8}
+
+.days-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.day-card{background:var(--card);border-radius:14px;padding:16px;box-shadow:var(--shadow);border-top:4px solid #ddd}
+.day-card.office{border-top-color:var(--office)}
+.day-card.wfh{border-top-color:var(--wfh)}
+.day-card.weekend{border-top-color:var(--weekend)}
+.day-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:11px}
+.day-name{font-weight:600;font-size:.92rem}
+.day-sub{font-size:.69rem;color:var(--ink3);margin-top:1px}
+.day-badges{display:flex;flex-direction:column;gap:3px;align-items:flex-end}
+.day-tag{font-size:.62rem;padding:2px 8px;border-radius:20px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+.tag-office{background:#fde8e2;color:#b85440}
+.tag-wfh{background:#dcf2ea;color:#2d7a5e}
+.tag-weekend{background:#ebe8f8;color:#5c4fa0}
+.tag-gym{background:#f6e6d0;color:#9a6a32}
+.meal-row{background:#faf8f5;border-radius:8px;padding:9px 11px;margin-bottom:7px}
+.meal-row.eaten{background:#eef7f1;border-left:3px solid var(--wfh)}
+.meal-row-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:3px}
+.meal-type-label{font-size:.62rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ink3)}
+.meal-actions{display:flex;gap:3px;align-items:center}
+.icon-btn{background:none;border:none;cursor:pointer;font-size:.72rem;color:var(--ink3);padding:2px 4px;border-radius:4px;transition:.15s}
+.icon-btn:hover{background:#ede9e3;color:var(--ink)}
+.eaten-check{width:15px;height:15px;border-radius:50%;border:2px solid #ccc;cursor:pointer;position:relative;transition:.15s}
+.eaten-check.on{background:var(--wfh);border-color:var(--wfh)}
+.eaten-check.on::after{content:'✓';position:absolute;top:-3px;left:1px;font-size:10px;color:#fff;font-weight:700}
+.meal-name-display{font-size:.85rem;font-weight:600}
+.meal-desc-display{font-size:.73rem;color:var(--ink2);line-height:1.4;margin-top:2px}
+.meal-macros{display:flex;gap:5px;margin-top:5px;flex-wrap:wrap}
+.macro-pill{font-size:.64rem;padding:2px 7px;border-radius:10px;font-weight:600}
+.m-cal{background:#fdeee8;color:#b85440}
+.m-prot{background:#dbeafe;color:#1d4ed8}
+.m-auto{background:#dcf2ea;color:#2d7a5e;font-style:italic}
+.meal-edit-form{display:none;flex-direction:column;gap:6px;margin-top:8px;border-top:1px solid var(--border);padding-top:8px}
+.meal-edit-form.open{display:flex}
+.edit-input{width:100%;border:1px solid var(--border);border-radius:6px;padding:5px 8px;font-family:inherit;font-size:.79rem;color:var(--ink);background:#fff}
+.edit-input:focus{outline:none;border-color:var(--accent)}
+.edit-row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.edit-num{width:66px!important}
+.edit-label-small{font-size:.66rem;color:var(--ink3);white-space:nowrap}
+.save-btn{background:var(--ink);color:#fff;border:none;border-radius:6px;padding:5px 12px;font-size:.77rem;font-weight:600;cursor:pointer;font-family:inherit;white-space:nowrap}
+.save-btn:hover{background:#333}
+.cancel-btn{background:none;border:1px solid var(--border);border-radius:6px;padding:5px 10px;font-size:.77rem;cursor:pointer;font-family:inherit}
+.auto-preview{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:7px;padding:8px 10px;font-size:.74rem;color:#166534;line-height:1.6}
+.auto-preview .ap-hint{font-size:.67rem;color:#4ade80;margin-top:2px;display:block}
+.use-estimate-btn{background:#16a34a;color:#fff;border:none;border-radius:5px;padding:4px 10px;font-size:.71rem;font-weight:600;cursor:pointer;font-family:inherit;margin-top:4px}
+.add-meal-btn{width:100%;background:none;border:1.5px dashed var(--border);border-radius:8px;padding:7px;font-size:.76rem;color:var(--ink3);cursor:pointer;font-family:inherit;margin-bottom:8px;transition:.15s}
+.add-meal-btn:hover{border-color:var(--accent);color:var(--accent);background:#fdf5f3}
+.day-total{display:flex;justify-content:space-between;padding-top:9px;border-top:1px solid var(--border);font-size:.78rem;font-weight:700;margin-top:3px}
+.total-cal{color:var(--office)}.total-prot{color:#2563a8}
+.day-note{font-size:.68rem;color:var(--ink3);font-style:italic;margin-top:4px}
+
+/* GROCERY */
+.grocery-layout{display:grid;grid-template-columns:248px 1fr;gap:18px}
+@media(max-width:680px){.grocery-layout{grid-template-columns:1fr}}
+.grocery-sidebar{position:sticky;top:70px;align-self:start}
+.progress-card{background:var(--card);border-radius:12px;padding:13px;box-shadow:var(--shadow);margin-bottom:11px}
+.progress-title{font-size:.72rem;font-weight:600;color:var(--ink2);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.prog-bar-out{background:var(--border);border-radius:20px;height:7px;overflow:hidden}
+.prog-bar-in{height:7px;border-radius:20px;background:var(--wfh);transition:width .4s}
+.prog-nums{display:flex;justify-content:space-between;margin-top:5px;font-size:.72rem;color:var(--ink3)}
+.prog-nums span{font-weight:600;color:var(--wfh)}
+.sidebar-actions{display:flex;flex-direction:column;gap:5px;margin-bottom:11px}
+.side-btn{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:7px 11px;font-size:.76rem;cursor:pointer;font-family:inherit;color:var(--ink2);text-align:left;transition:.15s}
+.side-btn:hover{background:var(--border);color:var(--ink)}
+.side-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.side-btn.danger{color:#c0392b;border-color:#fcc}
+.side-btn.danger:hover{background:#fff0ee}
+.tagmgr{background:var(--card);border-radius:12px;padding:13px;box-shadow:var(--shadow)}
+.tagmgr h4{font-size:.72rem;font-weight:600;color:var(--ink2);text-transform:uppercase;letter-spacing:.06em;margin-bottom:9px}
+.tagmgr-list{display:flex;flex-direction:column;gap:5px;margin-bottom:9px}
+.tagmgr-item{display:flex;align-items:center;gap:6px;font-size:.76rem}
+.tag-dot{width:11px;height:11px;border-radius:50%;flex-shrink:0}
+.tagmgr-item .tm-name{flex:1}
+.tagmgr-item .tm-del{background:none;border:none;cursor:pointer;color:#ccc;font-size:.78rem;padding:1px 4px;border-radius:4px}
+.tagmgr-item .tm-del:hover{color:#c0392b;background:#ffeaea}
+.tagmgr-add{display:flex;gap:5px}
+.tagmgr-add input{flex:1;border:1px solid var(--border);border-radius:6px;padding:5px 7px;font-family:inherit;font-size:.76rem}
+.tagmgr-add input[type=color]{width:34px;padding:2px;flex:none;cursor:pointer}
+.add-item-bar{background:var(--card);border-radius:12px;padding:13px 14px;box-shadow:var(--shadow);margin-bottom:13px}
+.add-item-bar h3{font-size:.76rem;font-weight:600;color:var(--ink2);margin-bottom:8px;text-transform:uppercase;letter-spacing:.06em}
+.add-item-row{display:flex;gap:7px;flex-wrap:wrap}
+.add-item-row input,.add-item-row select{border:1px solid var(--border);border-radius:7px;padding:6px 9px;font-family:inherit;font-size:.8rem;background:#fff;color:var(--ink)}
+.add-item-row input{flex:1;min-width:120px}
+.add-item-row input:focus,.add-item-row select:focus{outline:none;border-color:var(--accent)}
+.gcat-card{background:var(--card);border-radius:12px;box-shadow:var(--shadow);margin-bottom:11px;overflow:hidden}
+.gcat-header{display:flex;align-items:center;gap:9px;padding:12px 14px;border-bottom:1px solid var(--border)}
+.gcat-title{font-weight:600;font-size:.87rem;flex:1}
+.gcat-count{font-size:.69rem;color:var(--ink3)}
+.gcat-add-btn,.gcat-delete-btn{background:none;border:none;font-size:.75rem;cursor:pointer;color:var(--ink3);padding:2px 6px;border-radius:5px;transition:.15s}
+.gcat-add-btn:hover{background:var(--border);color:var(--ink)}
+.gcat-delete-btn:hover{background:#ffeaea;color:#c0392b}
+.gitem{display:flex;align-items:center;gap:9px;padding:8px 14px;border-bottom:1px solid #f5f2ee;transition:.12s}
+.gitem:last-child{border-bottom:none}
+.gitem:hover{background:#faf8f5}
+.gitem.checked .gitem-label{text-decoration:line-through;color:var(--ink3)}
+.gitem.checked .check-circle{background:var(--wfh);border-color:var(--wfh)}
+.gitem.checked .check-circle::after{opacity:1}
+.check-circle{width:17px;height:17px;border-radius:50%;border:2px solid #ccc;flex-shrink:0;cursor:pointer;position:relative;transition:.15s}
+.check-circle::after{content:'✓';position:absolute;top:-2px;left:1px;font-size:11px;font-weight:700;color:#fff;opacity:0}
+.gitem-main{flex:1;display:flex;flex-direction:column;gap:1px;cursor:pointer}
+.gitem-label{font-size:.81rem}
+.gitem-meta{font-size:.64rem;color:var(--ink3)}
+.gitem-label-input{flex:1;border:1px solid var(--accent);border-radius:5px;padding:3px 7px;font-family:inherit;font-size:.81rem}
+.gitem-chips{display:flex;gap:3px;flex-wrap:wrap;max-width:130px;justify-content:flex-end}
+.gchip{font-size:.6rem;padding:1px 6px;border-radius:7px;font-weight:700;color:#fff;cursor:pointer}
+.gitem-del,.gitem-edit-btn{background:none;border:none;font-size:.76rem;cursor:pointer;color:#ddd;padding:2px 4px;border-radius:4px;transition:.15s}
+.gitem-del:hover{color:#c0392b;background:#ffeaea}
+.gitem-edit-btn:hover{color:var(--accent);background:#fdf5f3}
+.tag-picker{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
+.tag-pick-chip{font-size:.62rem;padding:2px 7px;border-radius:8px;font-weight:600;cursor:pointer;border:1.5px solid transparent;color:#fff;opacity:.45}
+.tag-pick-chip.sel{opacity:1;border-color:rgba(0,0,0,.25)}
+.add-cat-bar{background:var(--card);border-radius:12px;padding:13px 14px;box-shadow:var(--shadow);margin-bottom:11px;display:flex;gap:7px;align-items:center}
+.add-cat-bar input{flex:1;border:1px solid var(--border);border-radius:7px;padding:6px 9px;font-family:inherit;font-size:.8rem}
+.add-cat-bar input:focus{outline:none;border-color:var(--accent)}
+.inline-add-row{display:flex;gap:6px;padding:7px 14px;border-top:1px dashed var(--border);flex-wrap:wrap}
+.inline-add-row input{flex:1;min-width:110px;border:1px solid var(--border);border-radius:6px;padding:5px 7px;font-family:inherit;font-size:.78rem}
+.inline-add-row input:focus{outline:none;border-color:var(--accent)}
+
+/* MODAL */
+.modal-bg{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:200;align-items:flex-start;justify-content:center;padding:30px 16px;overflow-y:auto}
+.modal-bg.open{display:flex}
+.modal{background:var(--bg);border-radius:16px;max-width:620px;width:100%;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.modal h2{font-family:'DM Serif Display',serif;font-size:1.4rem;margin-bottom:4px}
+.modal .modal-sub{color:var(--ink2);font-size:.83rem;margin-bottom:18px}
+.q-block{background:var(--card);border-radius:12px;padding:14px 16px;margin-bottom:11px;box-shadow:var(--shadow)}
+.q-block .q-text{font-size:.86rem;font-weight:600;margin-bottom:9px}
+.q-options{display:flex;flex-direction:column;gap:6px}
+.q-opt{display:flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid var(--border);border-radius:8px;cursor:pointer;font-size:.81rem;transition:.12s;background:#fff}
+.q-opt:hover{border-color:var(--accent)}
+.q-opt.sel{background:#fdf0ec;border-color:var(--accent);font-weight:600}
+.q-opt .q-radio{width:15px;height:15px;border-radius:50%;border:2px solid #ccc;flex-shrink:0;position:relative}
+.q-opt.sel .q-radio{border-color:var(--accent)}
+.q-opt.sel .q-radio::after{content:'';position:absolute;inset:3px;border-radius:50%;background:var(--accent)}
+.q-input{width:100%;border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-family:inherit;font-size:.83rem}
+.q-input:focus{outline:none;border-color:var(--accent)}
+.q-chips{display:flex;flex-wrap:wrap;gap:6px}
+.q-chip{padding:6px 11px;border:1px solid var(--border);border-radius:20px;cursor:pointer;font-size:.78rem;background:#fff;transition:.12s}
+.q-chip.sel{background:var(--wfh);color:#fff;border-color:var(--wfh);font-weight:600}
+.modal-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:16px}
+.report-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.report-stat{background:var(--card);border-radius:10px;padding:12px;box-shadow:var(--shadow);text-align:center}
+.report-stat .rs-num{font-size:1.4rem;font-weight:700;font-family:'DM Serif Display',serif}
+.report-stat .rs-label{font-size:.68rem;color:var(--ink3);text-transform:uppercase;letter-spacing:.05em;margin-top:3px}
+.code-box{width:100%;height:90px;border:1px solid var(--border);border-radius:8px;padding:10px;font-family:monospace;font-size:.72rem;resize:vertical;background:#fff}
+
+/* PROGRESS PAGE */
+.chart-card{background:var(--card);border-radius:14px;padding:18px;box-shadow:var(--shadow);margin-bottom:16px}
+.chart-card h3{font-size:.95rem;margin-bottom:14px}
+.weight-chart{width:100%;height:200px}
+.weight-entry-row{display:flex;gap:8px;align-items:center;margin-top:12px;flex-wrap:wrap}
+.weight-entry-row input{border:1px solid var(--border);border-radius:7px;padding:7px 10px;font-family:inherit;font-size:.82rem;width:120px}
+.hist-table{width:100%;border-collapse:collapse;font-size:.8rem}
+.hist-table th{text-align:left;padding:8px;border-bottom:2px solid var(--border);font-size:.7rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ink3)}
+.hist-table td{padding:8px;border-bottom:1px solid #f0ede8}
+.empty-hint{color:var(--ink3);font-size:.82rem;font-style:italic;padding:16px;text-align:center}
+/* ── Cloud sync UI ── */
+.sync-pill{display:flex;align-items:center;gap:6px;font-size:.72rem;font-weight:600;padding:5px 12px;border-radius:20px;background:rgba(255,255,255,.12);color:rgba(255,255,255,.85);cursor:pointer;transition:.2s;white-space:nowrap}
+.sync-pill:hover{background:rgba(255,255,255,.2)}
+.sync-dot{width:8px;height:8px;border-radius:50%;background:#9ca3af;flex-shrink:0}
+.sync-dot.online{background:#34d399;box-shadow:0 0 0 3px rgba(52,211,153,.25)}
+.sync-dot.syncing{background:#fbbf24;animation:pulse 1s infinite}
+.sync-dot.offline{background:#9ca3af}
+.sync-dot.error{background:#f87171}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.setup-banner{background:#fef2f7;border:1px solid #f9c8dd;border-radius:12px;padding:14px 16px;margin-bottom:16px;font-size:.83rem;color:#9d2c5c;line-height:1.6}
+.setup-banner strong{font-weight:700}
+.setup-banner code{background:#fce0eb;padding:1px 6px;border-radius:5px;font-size:.78rem}
+.suggest-panel{background:linear-gradient(135deg,#fff,#fef6fa);border:1px solid #f5d3e3;border-radius:12px;padding:14px 16px;margin-bottom:16px;box-shadow:var(--shadow)}
+.suggest-panel h4{font-size:.82rem;font-weight:700;color:#b03a6e;margin-bottom:4px;display:flex;align-items:center;gap:6px}
+.suggest-panel .sp-sub{font-size:.73rem;color:var(--ink3);margin-bottom:10px}
+.suggest-chips{display:flex;flex-wrap:wrap;gap:6px}
+.suggest-chip{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border:1px solid #f0c4d8;border-radius:20px;background:#fff;font-size:.76rem;cursor:pointer;transition:.12s}
+.suggest-chip:hover{background:#fdeef4;border-color:var(--accent)}
+.suggest-chip .sc-add{font-weight:700;color:var(--accent)}
+.suggest-dismiss{background:none;border:none;color:var(--ink3);font-size:.74rem;cursor:pointer;float:right;padding:2px 6px;border-radius:5px}
+.suggest-dismiss:hover{background:#f5d3e3;color:#b03a6e}
+.hist-week-card{background:var(--card);border-radius:12px;box-shadow:var(--shadow);margin-bottom:11px;overflow:hidden}
+.hist-week-head{display:flex;align-items:center;gap:10px;padding:13px 16px;cursor:pointer;border-bottom:1px solid var(--border)}
+.hist-week-head:hover{background:#faf8f5}
+.hist-week-title{font-weight:600;font-size:.9rem;flex:1}
+.hist-week-meta{font-size:.72rem;color:var(--ink3)}
+.hist-week-body{padding:12px 16px;display:none}
+.hist-week-body.open{display:block}
+.hist-day{font-size:.78rem;color:var(--ink2);padding:4px 0;border-bottom:1px solid #f5f2ee}
+.hist-day b{color:var(--ink)}
+.modal .setup-step{background:var(--card);border-radius:10px;padding:12px 14px;margin-bottom:9px;font-size:.82rem;line-height:1.6}
+.modal .setup-step b{color:var(--accent)}
+.modal .setup-step code{background:#f0ede8;padding:1px 6px;border-radius:5px;font-size:.76rem;word-break:break-all}
+.passphrase-input{width:100%;border:2px solid var(--accent);border-radius:10px;padding:12px 14px;font-family:inherit;font-size:1rem;text-align:center;letter-spacing:.02em}
+.passphrase-input:focus{outline:none;border-color:#c0392b}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-title">✨ My Week</div>
+  <div class="nav-tabs">
+    <button class="nav-tab active" onclick="showPage('meals',this)">📅 Meal Plan</button>
+    <button class="nav-tab" onclick="showPage('grocery',this)">🛒 Grocery</button>
+    <button class="nav-tab" onclick="showPage('progress',this)">📈 Progress</button>
+    <button class="nav-tab" onclick="showPage('history',this)">🗂️ History</button>
+    <button class="nav-tab" onclick="openFinalize()" style="background:var(--accent);color:#fff">✓ Finalize Week</button>
+    <div class="sync-pill" id="syncPill" onclick="openSyncInfo()" title="Cloud sync status">
+      <span class="sync-dot offline" id="syncDot"></span><span id="syncLabel">Local only</span>
+    </div>
+  </div>
+</nav>
+
+<!-- MEAL PLAN -->
+<div class="page active" id="page-meals">
+  <div class="week-banner">
+    <div><div class="wk-label">Currently planning</div><div class="wk-name" id="weekName">This Week</div></div>
+    <div style="display:flex;gap:8px"><button class="btn btn-ghost" onclick="openImport()">📥 Load week</button></div>
+  </div>
+  <div class="targets-row" id="targetsRow"></div>
+  <div id="suggestHost"></div>
+  <div class="prep-box" id="prepBox"></div>
+  <div class="days-grid" id="daysGrid"></div>
+</div>
+
+<!-- GROCERY -->
+<div class="page" id="page-grocery">
+  <div class="page-header"><h2>Grocery List</h2><p>Tap to check off · auto-unchecks when used up · custom tags</p></div>
+  <div class="grocery-layout">
+    <div class="grocery-sidebar">
+      <div class="progress-card">
+        <div class="progress-title">Shopping progress</div>
+        <div class="prog-bar-out"><div class="prog-bar-in" id="progBar" style="width:0%"></div></div>
+        <div class="prog-nums"><div id="progText">0 / 0</div><span id="progPct">0%</span></div>
+      </div>
+      <div class="sidebar-actions" id="filterBtns"></div>
+      <div class="tagmgr">
+        <h4>🏷️ Tags</h4>
+        <div class="tagmgr-list" id="tagmgrList"></div>
+        <div class="tagmgr-add">
+          <input type="text" id="newTagName" placeholder="New tag..." onkeydown="if(event.key==='Enter')addTag()">
+          <input type="color" id="newTagColor" value="#4a9e7f">
+          <button class="save-btn" style="padding:5px 9px" onclick="addTag()">+</button>
+        </div>
+      </div>
+    </div>
+    <div class="grocery-main">
+      <div class="add-item-bar">
+        <h3>Quick add item</h3>
+        <div class="add-item-row">
+          <input type="text" id="quickItemName" placeholder="Item name..." onkeydown="if(event.key==='Enter')quickAddItem()">
+          <select id="quickItemCat"></select>
+          <button class="save-btn" onclick="quickAddItem()">+ Add</button>
+        </div>
+      </div>
+      <div id="groceryCats"></div>
+      <div class="add-cat-bar">
+        <input type="text" id="newCatName" placeholder="New category (e.g. 🐟 Pescadería)..." onkeydown="if(event.key==='Enter')addCategory()">
+        <button class="save-btn" onclick="addCategory()">+ Category</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROGRESS -->
+<div class="page" id="page-progress">
+  <div class="page-header"><h2>Progress</h2><p>Weight trend & weekly history</p></div>
+  <div class="chart-card">
+    <h3>⚖️ Weight trend</h3>
+    <svg class="weight-chart" id="weightChart" viewBox="0 0 600 200" preserveAspectRatio="none"></svg>
+    <div class="weight-entry-row">
+      <input type="number" id="weightInput" placeholder="Weight (kg)" step="0.1">
+      <button class="btn btn-primary" onclick="logWeight()">Log weight today</button>
+      <span id="weightMsg" style="font-size:.78rem;color:var(--wfh)"></span>
+    </div>
+  </div>
+  <div class="chart-card">
+    <h3>📋 Weekly history</h3>
+    <div id="historyTable"></div>
+  </div>
+</div>
+
+<!-- HISTORY (browse past finalized weeks) -->
+<div class="page" id="page-history">
+  <div class="page-header"><h2>Week History</h2><p>Browse and revisit past weeks · start next week from any of them</p></div>
+  <div style="margin-bottom:14px">
+    <button class="btn btn-accent" onclick="startNextWeek()">➕ Start next week from current</button>
+    <span style="font-size:.76rem;color:var(--ink3);margin-left:8px">Carries over your days, meals & recurring groceries; resets all checkboxes.</span>
+  </div>
+  <div id="historyWeeks"></div>
+</div>
+
+<!-- SYNC INFO / SETUP MODAL -->
+<div class="modal-bg" id="syncModal">
+  <div class="modal" id="syncContent"></div>
+</div>
+
+<!-- PASSPHRASE MODAL -->
+<div class="modal-bg" id="passModal">
+  <div class="modal">
+    <h2>🔗 Connect your devices</h2>
+    <div class="modal-sub">Enter a household passphrase. Use the <b>same passphrase</b> on your phone and desktop and they'll share the same live data. Anyone with this passphrase can see your plan, so pick something only you know.</div>
+    <input class="passphrase-input" id="passInput" placeholder="e.g. sparkle-kitchen-62" autocomplete="off">
+    <div class="modal-actions">
+      <button class="cancel-btn" onclick="closeModal('passModal')">Cancel</button>
+      <button class="btn btn-accent" onclick="connectWithPassphrase()">Connect & sync</button>
+    </div>
+    <div style="font-size:.72rem;color:var(--ink3);margin-top:10px">Tip: write it down. To switch households later, tap the sync pill again.</div>
+  </div>
+</div>
+
+<!-- FINALIZE MODAL -->
+<div class="modal-bg" id="finalizeModal">
+  <div class="modal" id="finalizeContent"></div>
+</div>
+<!-- IMPORT MODAL -->
+<div class="modal-bg" id="importModal">
+  <div class="modal">
+    <h2>📥 Load a week</h2>
+    <div class="modal-sub">Paste the week code Claude gave you to load next week's plan + grocery list.</div>
+    <textarea class="code-box" id="importCode" placeholder="Paste week code here..."></textarea>
+    <div class="modal-actions">
+      <button class="cancel-btn" onclick="closeModal('importModal')">Cancel</button>
+      <button class="btn btn-accent" onclick="doImport()">Load week</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ═══════════════════════════════════════════════════════════════════════
+   ███  STEP 1 — PASTE YOUR FIREBASE CONFIG HERE  ███
+   ═══════════════════════════════════════════════════════════════════════
+   HOW TO GET THESE 6 VALUES (takes ~2 minutes, all free):
+
+   1. Go to  https://console.firebase.google.com  and click "Add project".
+      Name it anything (e.g. "my-week"). You can DISABLE Google Analytics.
+   2. When it's ready, click the  </>  (web) icon on the project home page
+      ("Add an app" → Web). Give it a nickname, click "Register app".
+   3. Firebase shows you a `firebaseConfig = { ... }` block. Copy each value
+      into the matching line below (keep the quotes).
+   4. In the left menu: Build → Authentication → Get started →
+      enable the "Anonymous" provider → Save.
+   5. In the left menu: Build → Firestore Database → Create database →
+      Start in "production mode" → pick a location near you (e.g. eur3) → Enable.
+   6. Then open the "Rules" tab in Firestore and paste the rules from
+      ███ STEP 2 ███ (search this file for "STEP 2"). Click Publish.
+
+   That's it on the Firebase side. If you leave the placeholders below
+   unchanged, the app simply runs in LOCAL-ONLY mode (still fully works,
+   just no cross-device sync).
+   ═══════════════════════════════════════════════════════════════════════ */
+const firebaseConfig = {
+  apiKey:            "AIzaSyA7Mwv9xo0KEkSjoVo4w-vLUG-fmgiYbkM",
+  authDomain:        "weekli-f636e.firebaseapp.com",
+  projectId:         "weekli-f636e",
+  storageBucket:     "weekli-f636e.firebasestorage.app",
+  messagingSenderId: "1059328006585",
+  appId:             "1:1059328006585:web:13437aebc91dfd7c613e68"
+};
+
+/* ███ STEP 2 — FIRESTORE SECURITY RULES (paste into Firestore "Rules" tab) ███
+   These rules require a signed-in user (anonymous auth counts) and let any
+   signed-in device read/write only under the /households/{passphrase} path.
+   The passphrase acts as the shared key. Copy everything between the lines:
+   ───────────────────────────────────────────────────────────────────────
+   rules_version = '2';
+   service cloud.firestore {
+     match /databases/{database}/documents {
+       match /households/{household} {
+         allow read, write: if request.auth != null;
+         match /weeks/{weekId} {
+           allow read, write: if request.auth != null;
+         }
+       }
+     }
+   }
+   ───────────────────────────────────────────────────────────────────────
+   FREE TIER NOTE: Firestore's free (Spark) plan includes 50k reads, 20k
+   writes, 1 GiB storage per day. A single-user weekly planner uses a tiny
+   fraction of that — you will not be charged. Anonymous auth is unlimited.
+*/
+
+const isConfigured = !firebaseConfig.apiKey.startsWith("PASTE_");
+
+// ═══════════════════════════════════════════════════════════
+//  FOOD DATABASE (auto kcal/protein estimation)
+// ═══════════════════════════════════════════════════════════
+const FOOD_DB=[
+ {keys:['scrambled egg','huevo revuelto','revuelto'],kcal:155,prot:13,unit:60,label:'per egg'},
+ {keys:['soy egg','soy-marinated egg','marinated egg','huevo soja','huevo marinado'],kcal:155,prot:13,unit:60,label:'per egg'},
+ {keys:['huevo','egg'],kcal:155,prot:13,unit:60,label:'per egg'},
+ {keys:['tortilla de patata','tortilla patata'],kcal:170,prot:6,unit:200,label:'200g portion'},
+ {keys:['pechuga','chicken breast','grilled chicken','pollo plancha','pollo'],kcal:165,prot:31,unit:150,label:'150g breast'},
+ {keys:['salmón ahumado','smoked salmon','salmón','salmon'],kcal:208,prot:20,unit:80,label:'80g'},
+ {keys:['entrecot','steak','bistec'],kcal:250,prot:26,unit:180,label:'180g steak'},
+ {keys:['ternera','beef'],kcal:250,prot:26,unit:150,label:'150g'},
+ {keys:['hamburguesa','burger','carne picada','patty'],kcal:280,prot:25,unit:150,label:'150g patty'},
+ {keys:['gyoza','dumpling'],kcal:220,prot:10,unit:150,label:'~10 gyozas'},
+ {keys:['curry guiso + arroz','curry + arroz','guiso + arroz','curry guiso','guiso'],kcal:480,prot:38,label:'stew + rice serving'},
+ {keys:['arroz','rice'],kcal:130,prot:3,unit:120,label:'120g cooked'},
+ {keys:['protein bar','barra proteína','breakfast bar'],kcal:200,prot:20,unit:60,label:'1 bar'},
+ {keys:['protein smoothie','smoothie','batido'],kcal:340,prot:32,label:'full smoothie'},
+ {keys:['protein ice cream','protein choc','helado proteína','ice cream bar'],kcal:100,prot:7,label:'1 bar'},
+ {keys:['iced coffee','café con leche','café'],kcal:80,prot:4,label:'large 250ml'},
+ {keys:['salmon salad','fancy salmon','fancy salad','salmón salad'],kcal:370,prot:28,label:'salad bowl'},
+ {keys:['ensalada','salad','mixed greens'],kcal:60,prot:3,unit:150,label:'side salad'},
+ {keys:['espárragos','asparagus'],kcal:20,prot:2,unit:200,label:'200g'},
+ {keys:['potato leek soup','sopa puerro','sopa patata','leek soup'],kcal:380,prot:28,label:'full bowl'},
+ {keys:['patata','potato'],kcal:86,prot:2,unit:150,label:'150g'},
+ {keys:['sándwich mixto','sandwich mixto','mixto con huevo'],kcal:550,prot:28,label:'mixto con huevo'},
+ {keys:['sándwich','sandwich','bocadillo'],kcal:480,prot:26,label:'sandwich'},
+ {keys:['gorgonzola','blue cheese','queso azul'],kcal:353,prot:21,unit:30,label:'30g'},
+ {keys:['greek yogurt','yogur griego','yogurt'],kcal:59,prot:10,unit:150,label:'150g'},
+ {keys:['leche','milk'],kcal:46,prot:3,unit:200,label:'200ml'},
+ {keys:['coca-cola zero','coke zero','cola zero'],kcal:0,prot:0,label:'330ml'},
+ {keys:['beer','cerveza','caña','mahou','estrella'],kcal:150,prot:1,unit:330,label:'1 caña'},
+ {keys:['chips','patatas fritas','crisps'],kcal:530,prot:7,unit:30,label:'30g'},
+ {keys:['wrap'],kcal:400,prot:22,label:'wrap'},
+ {keys:['gilda'],kcal:50,prot:3,unit:20,label:'per gilda'},
+ {keys:['apple juice','zumo manzana'],kcal:110,prot:0,label:'250ml'},
+];
+function estimateMacros(name){
+ const l=name.toLowerCase();let best=null,score=0;
+ for(const f of FOOD_DB)for(const k of f.keys)if(l.includes(k)&&k.length>score){score=k.length;best=f;}
+ if(!best)return null;
+ const num=l.match(/(\d+)\s*(huevo|egg|gyoza|caña|beer|cerveza|gilda)/);
+ let mult=1;if(num)mult=parseInt(num[1]);
+ const perKcal=best.unit?Math.round(best.kcal*best.unit/100):best.kcal;
+ const perProt=best.unit?Math.round(best.prot*best.unit/100):best.prot;
+ return{kcal:Math.round(perKcal*mult),prot:Math.round(perProt*mult),label:(mult>1?mult+'× ':'')+best.label,matched:best.keys[0]};
+}
+
+// ═══════════════════════════════════════════════════════════
+//  STATE
+// ═══════════════════════════════════════════════════════════
+const SK={meals:'mw_meals_v6',groc:'mw_groc_v6',tags:'mw_tags_v6',meta:'mw_meta_v6',weight:'mw_weight_v6',hist:'mw_hist_v6'};
+const todayISO=()=>new Date().toISOString().slice(0,10);
+const fmtDate=iso=>{if(!iso)return'';const d=new Date(iso+'T00:00');return d.toLocaleDateString('en-GB',{day:'numeric',month:'short'});};
+
+// default custom tags (TODAY/SUNDAY now live here, editable)
+const DEFAULT_TAGS=[
+ {id:'today',name:'TODAY',color:'#d9a400'},
+ {id:'sunday',name:'SUNDAY',color:'#7c6fad'},
+];
+// shelf life days for the safety timer (cautious = short)
+const SHELF={
+ 'salmón':3,'salmon':3,'pechuga':3,'pollo':3,'entrecot':4,'ternera':4,'carne':3,
+ 'huevo':10,'leche':5,'yogur':7,'gorgonzola':10,'nata':5,'lechuga':4,'ensalada':4,
+ 'pepino':6,'tomate':6,'espárrago':4,'puerro':7,'patata':21,'cebolla':21,'ajo':30,
+ 'pimiento':6,'calabacín':7,'fresa':4,'frambuesa':4,'plátano':6,'gyoza':60,
+ 'arroz':180,'tomate triturado':365,'curry':365,'soja':365,'mirin':365,'caldo':180,
+ 'miel':365,'aceite':365,'coca-cola':120,'pan':5,'proteína':120,'bar':120,'ice cream':120,
+ // household — long
+ 'papel':90,'bolsas':120,'aluminio':180,'limpia':90,'desengrasante':120,'multiusos':120,
+ 'detergente':60,'lejía':180,'lavavajillas':90,'estropajo':60,'suavizante':90,
+ 'champú':90,'acondicionador':90,'gel':90,'desodorante':120,'pasta de dientes':120,'cepillo':120,
+};
+function shelfDays(name){const l=name.toLowerCase();for(const k in SHELF)if(l.includes(k))return SHELF[k];return 14;}
+
+const DEFAULT_META={
+ weekName:'This Week',
+ calTarget:1400,protTarget:105,
+ prep:'<strong>📦 Today (Monday):</strong> Curry guiso on low heat + cook 300g arroz. &nbsp;|&nbsp; <strong>🌅 Sunday prep:</strong> Soy eggs (6u) · Grill 3 chicken breasts · Arroz · New guiso'
+};
+
+const DEFAULT_DAYS=[
+ {id:'mon',name:'Monday',sub:'Today · Quick prep 🧑‍🍳',type:'wfh',tags:['🏠 WFH'],note:'📦 Quick prep tonight: Curry guiso on low heat + cook 300g arroz',meals:[
+   {type:'☀️ Breakfast',name:'Scrambled eggs + iced coffee',desc:'3 huevos revueltos. Iced coffee con leche semi.',kcal:310,prot:26},
+   {type:'🥗 Lunch',name:'Fancy salmon salad',desc:'Pepino+tomate+80g salmón+gorgonzola+miel y mostaza.',kcal:370,prot:28},
+   {type:'🌙 Dinner',name:'Grilled chicken + ensalada verde',desc:'150g pechuga + greens. Light while the guiso slow-cooks.',kcal:310,prot:38},
+   {type:'🍫 Dessert',name:'Protein ice cream bar',desc:'',kcal:100,prot:7}]},
+ {id:'tue',name:'Tuesday',sub:'Tomorrow · CRE',type:'office',tags:['🏢 Office'],note:'⚠️ Lower protein — compensate Wed/Thu',meals:[
+   {type:'☀️ Breakfast',name:'Protein bar + iced coffee',desc:'1 protein bar. Iced coffee con leche semi.',kcal:300,prot:20},
+   {type:'🥪 Lunch · FIXED',name:'Sándwich mixto con huevo + Coca-Cola Zero',desc:'As planned. Skip sides.',kcal:550,prot:28},
+   {type:'🌙 Dinner',name:'Curry guiso + arroz',desc:"From today's batch.",kcal:480,prot:38},
+   {type:'🍫 Dessert',name:'Protein ice cream bar',desc:'',kcal:100,prot:7}]},
+ {id:'wed',name:'Wednesday',sub:'WFH',type:'wfh',tags:['🏠 WFH'],note:'✅ Batch guiso paying off',meals:[
+   {type:'☀️ Breakfast',name:'Scrambled eggs + iced coffee',desc:'3 huevos revueltos.',kcal:310,prot:26},
+   {type:'🥗 Lunch',name:'Fancy salmon salad',desc:'Pepino+tomate+80g salmón+gorgonzola+miel y mostaza.',kcal:370,prot:28},
+   {type:'🌙 Dinner',name:'Curry guiso + arroz',desc:'Batch from today.',kcal:480,prot:38},
+   {type:'🍫 Dessert',name:'Protein ice cream bar',desc:'',kcal:100,prot:7}]},
+ {id:'thu',name:'Thursday',sub:'WFH',type:'wfh',tags:['🏠 WFH'],note:'⭐ Best protein day',meals:[
+   {type:'☀️ Breakfast',name:'Soy-marinated eggs + iced coffee',desc:'2–3 huevos del batch.',kcal:280,prot:22},
+   {type:'🍗 Lunch',name:'Grilled chicken + asparagus',desc:'150g pechuga + 200g espárragos.',kcal:320,prot:40},
+   {type:'🌙 Dinner',name:'Curry guiso + arroz',desc:'Last serving.',kcal:480,prot:38},
+   {type:'🍫 Dessert',name:'Protein ice cream bar',desc:'',kcal:100,prot:7}]},
+ {id:'fri',name:'Friday',sub:'WFH',type:'wfh',tags:['🏠 WFH'],note:'🍺 Room for 2–3 cañas',meals:[
+   {type:'☀️ Breakfast',name:'Soy-marinated eggs + iced coffee',desc:'2–3 huevos del batch.',kcal:280,prot:22},
+   {type:'🥗 Lunch',name:'Fancy salmon salad',desc:'Repeat of Wednesday.',kcal:370,prot:28},
+   {type:'🌙 Dinner',name:'Grilled chicken + ensalada verde',desc:'150g pechuga + greens.',kcal:310,prot:38},
+   {type:'🍫 Dessert',name:'Protein ice cream bar',desc:'',kcal:100,prot:7}]},
+ {id:'sat',name:'Saturday',sub:'Weekend',type:'weekend',tags:['🌅 Weekend'],note:'🍺 3 Mahou ≈ 450 kcal extra',meals:[
+   {type:'☀️ Breakfast',name:'Protein smoothie',desc:'Frozen fruit + protein + Greek yogurt + leche.',kcal:340,prot:32},
+   {type:'🥩 Lunch',name:'Entrecot a la plancha + roasted veg',desc:'180g entrecot + verduras.',kcal:420,prot:40},
+   {type:'🌙 Dinner',name:'Gyozas de carne',desc:'10 gyozas pan-fried.',kcal:380,prot:22},
+   {type:'🍫 Dessert',name:'Protein ice cream bar',desc:'',kcal:100,prot:7}]},
+ {id:'sun',name:'Sunday',sub:'Prep Day 🧑‍🍳',type:'weekend',tags:['🌅 Weekend'],note:'🧑‍🍳 Prep: Soy eggs · 3 chicken breasts · Arroz · New guiso',meals:[
+   {type:'☀️ Breakfast',name:'Protein smoothie',desc:'Same as Saturday.',kcal:340,prot:32},
+   {type:'🍜 Lunch',name:'Potato leek soup',desc:'Patatas+puerros+caldo+nata+100g pollo. 2 servings.',kcal:380,prot:28},
+   {type:'🌙 Dinner',name:'Grilled chicken + ensalada verde',desc:'Eat a prepped breast.',kcal:310,prot:38},
+   {type:'🍫 Dessert',name:'Protein ice cream bar',desc:'',kcal:100,prot:7}]}
+];
+
+const DEFAULT_GROCERY=[
+ {id:'proteinas',title:'🥩 Proteínas',items:[
+   {id:'g1',name:'Huevos (12u)',checked:false,tags:['today','sunday']},
+   {id:'g2',name:'Pechuga de pollo (500g+)',checked:false,tags:['sunday']},
+   {id:'g3',name:'Ternera para guisar (600g)',checked:false,tags:['today']},
+   {id:'g4',name:'Salmón ahumado (150g)',checked:false,tags:[]},
+   {id:'g5',name:'Entrecot (180–200g)',checked:false,tags:[]},
+   {id:'g6',name:'Gyozas de carne (frozen)',checked:false,tags:[]},
+   {id:'g7',name:'Proteína en polvo',checked:false,tags:[]},
+   {id:'g8',name:'Protein breakfast bars (x4–6)',checked:false,tags:[]},
+   {id:'g9',name:'Protein ice cream bars',checked:false,tags:[]}]},
+ {id:'verduras',title:'🥬 Verduras y frescos',items:[
+   {id:'g10',name:'Espárragos (1 manojo)',checked:false,tags:[]},
+   {id:'g11',name:'Pepinos (3u)',checked:false,tags:[]},
+   {id:'g12',name:'Tomates cherry',checked:false,tags:[]},
+   {id:'g13',name:'Lechuga / ensalada mix',checked:false,tags:[]},
+   {id:'g14',name:'Puerros (2u)',checked:false,tags:['sunday']},
+   {id:'g15',name:'Patatas medianas (4u)',checked:false,tags:['today','sunday']},
+   {id:'g16',name:'Cebolla (2u)',checked:false,tags:['today']},
+   {id:'g17',name:'Ajo',checked:false,tags:['today']},
+   {id:'g18',name:'Pimientos + calabacín',checked:false,tags:[]}]},
+ {id:'lacteos',title:'🧀 Lácteos y fríos',items:[
+   {id:'g19',name:'Leche semi-desnatada (1L)',checked:false,tags:[]},
+   {id:'g20',name:'Yogur griego (500g)',checked:false,tags:[]},
+   {id:'g21',name:'Gorgonzola (pequeño)',checked:false,tags:[]},
+   {id:'g22',name:'Nata light (para sopa)',checked:false,tags:['sunday']}]},
+ {id:'despensa',title:'🛍️ Despensa',items:[
+   {id:'g23',name:'Arroz (500g)',checked:false,tags:['today']},
+   {id:'g24',name:'Tomate triturado (lata)',checked:false,tags:['today']},
+   {id:'g25',name:'Curry en polvo',checked:false,tags:['today']},
+   {id:'g26',name:'Salsa de soja',checked:false,tags:['today','sunday']},
+   {id:'g27',name:'Mirin',checked:false,tags:['sunday']},
+   {id:'g28',name:'Caldo de pollo (brick)',checked:false,tags:['sunday']},
+   {id:'g29',name:'Miel y mostaza',checked:false,tags:[]},
+   {id:'g30',name:'Aceite de oliva',checked:false,tags:[]},
+   {id:'g31',name:'Coca-Cola Zero',checked:false,tags:[]},
+   {id:'g32',name:'Pan de centeno',checked:false,tags:[]}]},
+ {id:'congelados',title:'❄️ Congelados',items:[
+   {id:'g33',name:'Fresas congeladas',checked:false,tags:[]},
+   {id:'g34',name:'Frambuesas congeladas',checked:false,tags:[]},
+   {id:'g35',name:'Plátano congelado',checked:false,tags:[]}]},
+ {id:'hogar',title:'🏠 Hogar y limpieza',items:[
+   {id:'g36',name:'Papel de cocina',checked:false,tags:[]},
+   {id:'g37',name:'Papel higiénico',checked:false,tags:[]},
+   {id:'g38',name:'Bolsas de basura',checked:false,tags:[]},
+   {id:'g39',name:'Papel de aluminio / film',checked:false,tags:[]},
+   {id:'g40',name:'Limpiacristales',checked:false,tags:[]},
+   {id:'g41',name:'Desengrasante',checked:false,tags:[]},
+   {id:'g42',name:'Limpiador multiusos',checked:false,tags:[]},
+   {id:'g43',name:'Detergente lavadora',checked:false,tags:[]},
+   {id:'g44',name:'Lejía',checked:false,tags:[]},
+   {id:'g45',name:'Lavavajillas',checked:false,tags:[]},
+   {id:'g46',name:'Estropajo / bayeta',checked:false,tags:[]},
+   {id:'g47',name:'Suavizante',checked:false,tags:[]}]},
+ {id:'personal',title:'🧴 Higiene personal',items:[
+   {id:'g48',name:'Champú',checked:false,tags:[]},
+   {id:'g49',name:'Acondicionador',checked:false,tags:[]},
+   {id:'g50',name:'Gel de ducha',checked:false,tags:[]},
+   {id:'g51',name:'Desodorante',checked:false,tags:[]},
+   {id:'g52',name:'Pasta de dientes',checked:false,tags:[]},
+   {id:'g53',name:'Cepillo de dientes',checked:false,tags:[]}]}
+];
+
+let days   =load(SK.meals,DEFAULT_DAYS);
+let grocery=load(SK.groc,DEFAULT_GROCERY);
+let tags   =load(SK.tags,DEFAULT_TAGS);
+let meta   =load(SK.meta,DEFAULT_META);
+let weightLog=load(SK.weight,[]);
+let history=load(SK.hist,[]);
+let activeFilter='all';
+
+function load(k,def){try{const v=JSON.parse(localStorage.getItem(k));return v||JSON.parse(JSON.stringify(def));}catch(e){return JSON.parse(JSON.stringify(def));}}
+function save(k,v){
+  localStorage.setItem(k,JSON.stringify(v));   // offline cache (always works)
+  schedulePush();                              // also push to cloud (debounced)
+}
+function uid(){return 'x'+Math.random().toString(36).slice(2,9);}
+function tagById(id){return tags.find(t=>t.id===id);}
+
+// ═══════════════════════════════════════════════════════════
+//  AUTO-UNCHECK (safety timer) — runs on load
+//  If an item was checked (bought) more than shelfDays ago, uncheck it
+// ═══════════════════════════════════════════════════════════
+function runAutoUncheck(){
+ const now=new Date();let changed=false;
+ grocery.forEach(c=>c.items.forEach(it=>{
+   if(it.checked&&it.checkedDate){
+     const days=Math.floor((now-new Date(it.checkedDate+'T00:00'))/(1000*60*60*24));
+     const limit=it.shelf||shelfDays(it.name);
+     if(days>=limit){it.checked=false;it.autoUnchecked=todayISO();it.checkedDate=null;changed=true;}
+   }
+ }));
+ if(changed)save(SK.groc,grocery);
+}
+
+// ═══════════════════════════════════════════════════════════
+//  PAGE NAV
+// ═══════════════════════════════════════════════════════════
+function showPage(name,btn){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.querySelectorAll('.nav-tab').forEach(b=>b.classList.remove('active'));
+ document.getElementById('page-'+name).classList.add('active');
+ if(btn)btn.classList.add('active');
+ if(name==='grocery'){renderGrocery();populateCatSelect();renderTagMgr();renderFilters();}
+ if(name==='progress'){renderWeightChart();renderHistory();}
+ if(name==='history'){renderHistoryWeeks();}
+}
+
+// ═══════════════════════════════════════════════════════════
+//  MEAL PLAN
+// ═══════════════════════════════════════════════════════════
+function renderMeta(){
+ document.getElementById('weekName').textContent=meta.weekName;
+ document.getElementById('prepBox').innerHTML=meta.prep;
+ // target bars based on planned avg
+ const allK=days.flatMap(d=>d.meals.map(m=>Number(m.kcal)||0));
+ const avgK=days.length?Math.round(days.reduce((s,d)=>s+d.meals.reduce((a,m)=>a+(+m.kcal||0),0),0)/days.length):0;
+ const avgP=days.length?Math.round(days.reduce((s,d)=>s+d.meals.reduce((a,m)=>a+(+m.prot||0),0),0)/days.length):0;
+ const kPct=Math.min(100,Math.round(avgK/meta.calTarget*100));
+ const pPct=Math.min(100,Math.round(avgP/meta.protTarget*100));
+ document.getElementById('targetsRow').innerHTML=`
+   <div class="target-card"><div class="tc-label">Avg daily calories</div><div class="tc-val" style="color:var(--office)">${avgK} <span style="font-size:.75rem;color:var(--ink3);font-weight:400">/ ${meta.calTarget} target</span></div><div class="tc-bar-out"><div class="tc-bar-in" style="width:${kPct}%;background:var(--office)"></div></div></div>
+   <div class="target-card"><div class="tc-label">Avg daily protein</div><div class="tc-val" style="color:#2563a8">${avgP}g <span style="font-size:.75rem;color:var(--ink3);font-weight:400">/ ${meta.protTarget}g target</span></div><div class="tc-bar-out"><div class="tc-bar-in" style="width:${pPct}%;background:#2563a8"></div></div></div>`;
+}
+
+function renderMeals(){
+ renderMeta();
+ const grid=document.getElementById('daysGrid');grid.innerHTML='';
+ days.forEach(day=>{
+   const tK=day.meals.reduce((s,m)=>s+(+m.kcal||0),0);
+   const tP=day.meals.reduce((s,m)=>s+(+m.prot||0),0);
+   const badges=(day.tags||[]).map(t=>{
+     let cls='tag-weekend';
+     if(t.includes('Office'))cls='tag-office';else if(t.includes('WFH'))cls='tag-wfh';
+     else if(t.includes('Gym'))cls='tag-gym';else if(t.includes('Weekend'))cls='tag-weekend';
+     return `<span class="day-tag ${cls}">${t}</span>`;
+   }).join('');
+   const card=document.createElement('div');card.className='day-card '+day.type;
+   card.innerHTML=`
+     <div class="day-header">
+       <div><div class="day-name">${day.name}</div><div class="day-sub">${day.sub}</div></div>
+       <div class="day-badges">${badges}</div>
+     </div>
+     <div id="meals_${day.id}"></div>
+     <button class="add-meal-btn" onclick="startAddMeal('${day.id}')">+ Add meal / snack</button>
+     <div class="day-total" id="total_${day.id}">
+       <span class="total-cal">🔥 ${tK} kcal</span><span class="total-prot">💪 ${tP}g protein</span></div>
+     ${day.note?`<div class="day-note">${day.note}</div>`:''}`;
+   grid.appendChild(card);
+   const mc=card.querySelector('#meals_'+day.id);
+   day.meals.forEach((m,mi)=>mc.appendChild(buildMealRow(day,mi)));
+ });
+}
+
+function buildMealRow(day,mi){
+ const m=day.meals[mi];
+ const row=document.createElement('div');row.className='meal-row'+(m.eaten?' eaten':'');row.id=`mr_${day.id}_${mi}`;
+ row.innerHTML=`
+   <div class="meal-row-header">
+     <span class="meal-type-label">${m.type}</span>
+     <div class="meal-actions">
+       <div class="eaten-check ${m.eaten?'on':''}" onclick="toggleEaten('${day.id}',${mi})" title="Mark as eaten"></div>
+       <button class="icon-btn" onclick="toggleEdit('${day.id}',${mi})" title="Edit">✏️</button>
+       <button class="icon-btn" onclick="deleteMeal('${day.id}',${mi})" title="Delete">🗑️</button>
+     </div>
+   </div>
+   <div class="meal-name-display">${m.name||'<em style="color:var(--ink3)">Untitled</em>'}</div>
+   ${m.desc?`<div class="meal-desc-display">${m.desc}</div>`:''}
+   <div class="meal-macros">
+     <span class="macro-pill m-cal">${m.kcal} kcal</span>
+     <span class="macro-pill m-prot">${m.prot}g prot</span>
+     ${m.autoEstimated?'<span class="macro-pill m-auto">~est</span>':''}
+   </div>
+   <div class="meal-edit-form" id="ef_${day.id}_${mi}">
+     <input class="edit-input" id="ei_type_${day.id}_${mi}" value="${esc(m.type)}" placeholder="Label (☀️ Breakfast)">
+     <input class="edit-input" id="ei_name_${day.id}_${mi}" value="${esc(m.name)}" placeholder="Meal name" oninput="liveEstimate('${day.id}',${mi})">
+     <input class="edit-input" id="ei_desc_${day.id}_${mi}" value="${esc(m.desc||'')}" placeholder="Description (optional)">
+     <div id="ap_${day.id}_${mi}"></div>
+     <div class="edit-row">
+       <input class="edit-input edit-num" id="ei_kcal_${day.id}_${mi}" type="number" value="${m.kcal}" placeholder="kcal"><span class="edit-label-small">kcal</span>
+       <input class="edit-input edit-num" id="ei_prot_${day.id}_${mi}" type="number" value="${m.prot}" placeholder="prot"><span class="edit-label-small">g prot</span>
+       <button class="save-btn" onclick="saveMealEdit('${day.id}',${mi})">Save</button>
+       <button class="cancel-btn" onclick="toggleEdit('${day.id}',${mi})">Cancel</button>
+     </div>
+   </div>`;
+ return row;
+}
+function esc(s){return(s||'').replace(/"/g,'&quot;');}
+
+function liveEstimate(d,mi){
+ const v=document.getElementById(`ei_name_${d}_${mi}`).value;
+ const ap=document.getElementById(`ap_${d}_${mi}`);
+ const e=estimateMacros(v);
+ ap.innerHTML=e?`<div class="auto-preview"><strong>🤖 Auto-estimate:</strong> ${e.kcal} kcal · ${e.prot}g prot<span class="ap-hint">Based on: ${e.matched} (${e.label})</span><button class="use-estimate-btn" onclick="applyEst('${d}',${mi},${e.kcal},${e.prot})">Use this ↗</button></div>`
+ :`<div style="font-size:.71rem;color:var(--ink3);padding:3px 0">No match — enter kcal/prot manually</div>`;
+}
+function applyEst(d,mi,k,p){document.getElementById(`ei_kcal_${d}_${mi}`).value=k;document.getElementById(`ei_prot_${d}_${mi}`).value=p;}
+function toggleEdit(d,mi){const f=document.getElementById(`ef_${d}_${mi}`);if(f.classList.toggle('open'))liveEstimate(d,mi);}
+function saveMealEdit(d,mi){
+ const day=days.find(x=>x.id===d);
+ const name=document.getElementById(`ei_name_${d}_${mi}`).value;
+ const k=+document.getElementById(`ei_kcal_${d}_${mi}`).value||0;
+ const p=+document.getElementById(`ei_prot_${d}_${mi}`).value||0;
+ const e=estimateMacros(name);
+ day.meals[mi]={type:document.getElementById(`ei_type_${d}_${mi}`).value,name,desc:document.getElementById(`ei_desc_${d}_${mi}`).value,kcal:k,prot:p,autoEstimated:!!(e&&e.kcal===k&&e.prot===p),eaten:day.meals[mi].eaten};
+ save(SK.meals,days);renderMeals();
+}
+function deleteMeal(d,mi){if(!confirm('Remove this meal?'))return;days.find(x=>x.id===d).meals.splice(mi,1);save(SK.meals,days);renderMeals();}
+function startAddMeal(d){const day=days.find(x=>x.id===d);day.meals.push({type:'🍽️ Meal',name:'',desc:'',kcal:0,prot:0});save(SK.meals,days);renderMeals();const mi=day.meals.length-1;setTimeout(()=>{const f=document.getElementById(`ef_${d}_${mi}`);if(f){f.classList.add('open');f.scrollIntoView({behavior:'smooth',block:'nearest'});}},60);}
+
+// Mark meal eaten → deduct from grocery (consumption-based half of hybrid)
+function toggleEaten(d,mi){
+ const day=days.find(x=>x.id===d);const m=day.meals[mi];m.eaten=!m.eaten;
+ save(SK.meals,days);
+ if(m.eaten)deductFromGrocery(m.name);
+ renderMeals();
+}
+// crude consumption deduction: match meal keywords to grocery items, uncheck perishable ones
+function deductFromGrocery(mealName){
+ const l=(mealName||'').toLowerCase();let changed=false;
+ grocery.forEach(c=>c.items.forEach(it=>{
+   if(!it.checked)return;
+   const w=it.name.toLowerCase().split(/[\s(]/)[0];
+   if(w.length>3&&l.includes(w)){
+     const sl=it.shelf||shelfDays(it.name);
+     if(sl<=10){it.checked=false;it.checkedDate=null;it.autoUnchecked=todayISO();changed=true;}
+   }
+ }));
+ if(changed)save(SK.groc,grocery);
+}
+
+// ═══════════════════════════════════════════════════════════
+//  GROCERY
+// ═══════════════════════════════════════════════════════════
+function renderFilters(){
+ const wrap=document.getElementById('filterBtns');
+ let html=`<button class="side-btn ${activeFilter==='all'?'active':''}" onclick="filterItems('all')">📋 Show all</button>`;
+ tags.forEach(t=>{html+=`<button class="side-btn ${activeFilter==='tag:'+t.id?'active':''}" onclick="filterItems('tag:${t.id}')"><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:${t.color};margin-right:6px"></span>${t.name}</button>`;});
+ html+=`<button class="side-btn ${activeFilter==='unchecked'?'active':''}" onclick="filterItems('unchecked')">☐ Unchecked only</button>`;
+ html+=`<button class="side-btn danger" onclick="clearAllChecks()">↺ Uncheck all</button>`;
+ wrap.innerHTML=html;
+}
+function renderTagMgr(){
+ document.getElementById('tagmgrList').innerHTML=tags.map(t=>`
+   <div class="tagmgr-item"><span class="tag-dot" style="background:${t.color}"></span><span class="tm-name">${t.name}</span><button class="tm-del" onclick="deleteTag('${t.id}')">✕</button></div>`).join('')||'<div style="font-size:.74rem;color:var(--ink3)">No tags yet</div>';
+}
+function addTag(){
+ const name=document.getElementById('newTagName').value.trim();if(!name)return;
+ const color=document.getElementById('newTagColor').value;
+ tags.push({id:uid(),name:name.toUpperCase(),color});save(SK.tags,tags);
+ document.getElementById('newTagName').value='';
+ renderTagMgr();renderFilters();renderGrocery();
+}
+function deleteTag(id){
+ if(!confirm('Delete this tag everywhere?'))return;
+ tags=tags.filter(t=>t.id!==id);
+ grocery.forEach(c=>c.items.forEach(it=>it.tags=it.tags.filter(x=>x!==id)));
+ save(SK.tags,tags);save(SK.groc,grocery);
+ renderTagMgr();renderFilters();renderGrocery();
+}
+
+function renderGrocery(){
+ const cont=document.getElementById('groceryCats');cont.innerHTML='';
+ grocery.forEach(cat=>{
+   let items=cat.items;
+   if(activeFilter.startsWith('tag:')){const tid=activeFilter.slice(4);items=items.filter(i=>i.tags.includes(tid));}
+   else if(activeFilter==='unchecked')items=items.filter(i=>!i.checked);
+   const ck=cat.items.filter(i=>i.checked).length,tot=cat.items.length;
+   const div=document.createElement('div');div.className='gcat-card';
+   div.innerHTML=`
+     <div class="gcat-header"><div class="gcat-title">${cat.title}</div><div class="gcat-count">${ck}/${tot}</div>
+       <button class="gcat-add-btn" onclick="showInlineAdd('${cat.id}')">+ Add</button>
+       <button class="gcat-delete-btn" onclick="deleteCat('${cat.id}')">🗑️</button></div>
+     <div id="ci_${cat.id}">${items.length===0?'<div style="padding:9px 14px;font-size:.79rem;color:var(--ink3)">No items match filter</div>':items.map(it=>itemHTML(cat.id,it)).join('')}</div>
+     <div class="inline-add-row" id="ia_${cat.id}" style="display:none">
+       <input type="text" placeholder="Item name..." id="ii_${cat.id}" onkeydown="if(event.key==='Enter')inlineAdd('${cat.id}')">
+       <button class="save-btn" onclick="inlineAdd('${cat.id}')">Add</button>
+       <button class="cancel-btn" onclick="document.getElementById('ia_${cat.id}').style.display='none'">✕</button></div>`;
+   cont.appendChild(div);
+ });
+ updateProgress();
+}
+function itemHTML(catId,it){
+ const chips=it.tags.map(tid=>{const t=tagById(tid);return t?`<span class="gchip" style="background:${t.color}">${t.name}</span>`:'';}).join('');
+ let meta='';
+ if(it.checked&&it.checkedDate)meta=`✓ bought ${fmtDate(it.checkedDate)}`;
+ else if(it.autoUnchecked)meta=`↺ auto-removed ${fmtDate(it.autoUnchecked)} — likely used up`;
+ return `<div class="gitem ${it.checked?'checked':''}" id="gi_${it.id}">
+   <div class="check-circle" onclick="toggleCheck('${catId}','${it.id}')"></div>
+   <div class="gitem-main" onclick="toggleCheck('${catId}','${it.id}')">
+     <span class="gitem-label">${it.name}</span>${meta?`<span class="gitem-meta">${meta}</span>`:''}</div>
+   <div class="gitem-chips">${chips}</div>
+   <button class="gitem-edit-btn" onclick="editItemInline('${catId}','${it.id}')">✏️</button>
+   <button class="gitem-del" onclick="deleteItem('${catId}','${it.id}')">✕</button></div>`;
+}
+function editItemInline(catId,itemId){
+ const el=document.getElementById('gi_'+itemId);
+ const it=grocery.find(c=>c.id===catId).items.find(i=>i.id===itemId);
+ const picker=tags.map(t=>`<span class="tag-pick-chip ${it.tags.includes(t.id)?'sel':''}" style="background:${t.color}" onclick="toggleItemTag('${catId}','${itemId}','${t.id}',this)">${t.name}</span>`).join('');
+ el.innerHTML=`
+   <input class="gitem-label-input" value="${esc(it.name)}" id="gei_${itemId}" onkeydown="if(event.key==='Enter')saveItemEdit('${catId}','${itemId}')">
+   <button class="save-btn" style="padding:4px 10px;font-size:.74rem" onclick="saveItemEdit('${catId}','${itemId}')">Save</button>
+   <button class="cancel-btn" style="padding:4px 8px;font-size:.74rem" onclick="renderGrocery()">✕</button>`;
+ const pickRow=document.createElement('div');pickRow.className='tag-picker';pickRow.style.flexBasis='100%';pickRow.innerHTML=picker;
+ el.appendChild(pickRow);el.style.flexWrap='wrap';
+}
+let _editTags={};
+function toggleItemTag(catId,itemId,tagId,el){
+ const it=grocery.find(c=>c.id===catId).items.find(i=>i.id===itemId);
+ if(it.tags.includes(tagId)){it.tags=it.tags.filter(x=>x!==tagId);el.classList.remove('sel');}
+ else{it.tags.push(tagId);el.classList.add('sel');}
+ save(SK.groc,grocery);
+}
+function saveItemEdit(catId,itemId){
+ const it=grocery.find(c=>c.id===catId).items.find(i=>i.id===itemId);
+ const n=document.getElementById('gei_'+itemId).value.trim();if(n)it.name=n;
+ save(SK.groc,grocery);renderGrocery();
+}
+function toggleCheck(catId,itemId){
+ const it=grocery.find(c=>c.id===catId).items.find(i=>i.id===itemId);
+ it.checked=!it.checked;
+ if(it.checked){it.checkedDate=todayISO();it.autoUnchecked=null;it.shelf=shelfDays(it.name);}
+ else{it.checkedDate=null;}
+ save(SK.groc,grocery);renderGrocery();
+}
+function deleteItem(catId,itemId){const c=grocery.find(x=>x.id===catId);c.items=c.items.filter(i=>i.id!==itemId);save(SK.groc,grocery);renderGrocery();}
+function deleteCat(catId){if(!confirm('Delete this entire category?'))return;grocery=grocery.filter(c=>c.id!==catId);save(SK.groc,grocery);renderGrocery();populateCatSelect();}
+function showInlineAdd(catId){document.getElementById('ia_'+catId).style.display='flex';document.getElementById('ii_'+catId).focus();}
+function inlineAdd(catId){const n=document.getElementById('ii_'+catId).value.trim();if(!n)return;grocery.find(c=>c.id===catId).items.push({id:uid(),name:n,checked:false,tags:[]});save(SK.groc,grocery);renderGrocery();}
+function quickAddItem(){const n=document.getElementById('quickItemName').value.trim();if(!n)return;const cid=document.getElementById('quickItemCat').value;const c=grocery.find(x=>x.id===cid);if(!c)return;c.items.push({id:uid(),name:n,checked:false,tags:[]});save(SK.groc,grocery);renderGrocery();document.getElementById('quickItemName').value='';}
+function addCategory(){const n=document.getElementById('newCatName').value.trim();if(!n)return;grocery.push({id:uid(),title:n,items:[]});save(SK.groc,grocery);renderGrocery();populateCatSelect();document.getElementById('newCatName').value='';}
+function populateCatSelect(){const s=document.getElementById('quickItemCat');if(s)s.innerHTML=grocery.map(c=>`<option value="${c.id}">${c.title}</option>`).join('');}
+function updateProgress(){let t=0,d=0;grocery.forEach(c=>c.items.forEach(i=>{t++;if(i.checked)d++;}));const p=t?Math.round(d/t*100):0;document.getElementById('progBar').style.width=p+'%';document.getElementById('progText').textContent=d+' / '+t;document.getElementById('progPct').textContent=p+'%';}
+function filterItems(f){activeFilter=f;renderFilters();renderGrocery();}
+function clearAllChecks(){if(!confirm('Uncheck all items?'))return;grocery.forEach(c=>c.items.forEach(i=>{i.checked=false;i.checkedDate=null;}));save(SK.groc,grocery);renderGrocery();}
+
+// ═══════════════════════════════════════════════════════════
+//  WEIGHT + HISTORY
+// ═══════════════════════════════════════════════════════════
+function logWeight(){
+ const v=parseFloat(document.getElementById('weightInput').value);
+ if(!v||v<30||v>250){document.getElementById('weightMsg').textContent='Enter a valid weight';return;}
+ const t=todayISO();const ex=weightLog.find(w=>w.date===t);
+ if(ex)ex.kg=v;else weightLog.push({date:t,kg:v});
+ weightLog.sort((a,b)=>a.date.localeCompare(b.date));
+ save(SK.weight,weightLog);
+ document.getElementById('weightInput').value='';
+ document.getElementById('weightMsg').textContent='✓ Logged '+v+'kg';
+ renderWeightChart();
+}
+function renderWeightChart(){
+ const svg=document.getElementById('weightChart');
+ if(weightLog.length===0){svg.innerHTML=`<text x="300" y="100" text-anchor="middle" fill="#a8a29e" font-size="13" font-family="DM Sans">No weight logged yet — add your first entry below</text>`;return;}
+ const W=600,H=200,pad=36;
+ const kgs=weightLog.map(w=>w.kg);
+ const min=Math.min(...kgs)-1,max=Math.max(...kgs)+1;
+ const n=weightLog.length;
+ const x=i=>n===1?W/2:pad+(W-2*pad)*i/(n-1);
+ const y=k=>H-pad-(H-2*pad)*(k-min)/(max-min||1);
+ let pts=weightLog.map((w,i)=>`${x(i)},${y(w.kg)}`).join(' ');
+ let dots=weightLog.map((w,i)=>`<circle cx="${x(i)}" cy="${y(w.kg)}" r="4" fill="#e07a5f"/><text x="${x(i)}" y="${y(w.kg)-10}" text-anchor="middle" font-size="10" fill="#57534e" font-family="DM Sans">${w.kg}</text>`).join('');
+ let labels=weightLog.map((w,i)=>`<text x="${x(i)}" y="${H-12}" text-anchor="middle" font-size="9" fill="#a8a29e" font-family="DM Sans">${fmtDate(w.date)}</text>`).join('');
+ const first=weightLog[0].kg,last=weightLog[n-1].kg,diff=(last-first).toFixed(1);
+ svg.innerHTML=`
+   <polyline points="${pts}" fill="none" stroke="#e07a5f" stroke-width="2.5"/>
+   ${dots}${labels}
+   ${n>1?`<text x="${W-pad}" y="20" text-anchor="end" font-size="12" font-family="DM Sans" fill="${diff<=0?'#2d7a5e':'#b85440'}" font-weight="700">${diff>0?'+':''}${diff}kg total</text>`:''}`;
+}
+function renderHistory(){
+ const c=document.getElementById('historyTable');
+ if(history.length===0){c.innerHTML='<div class="empty-hint">No weeks finalized yet. Hit "Finalize Week" when you finish a week to build your history.</div>';return;}
+ c.innerHTML=`<table class="hist-table"><thead><tr><th>Week</th><th>Weight</th><th>Adherence</th><th>Satisfaction</th><th>Gym</th><th>Avg kcal</th></tr></thead><tbody>
+   ${history.map(h=>`<tr><td>${h.weekName||h.date}</td><td>${h.weight?h.weight+'kg':'—'}</td><td>${h.adherence||'—'}</td><td>${h.satisfaction?h.satisfaction+'/5':'—'}</td><td>${h.gym!=null?h.gym+'×':'—'}</td><td>${h.avgKcal||'—'}</td></tr>`).join('')}
+   </tbody></table>`;
+}
+
+// ═══════════════════════════════════════════════════════════
+//  FINALIZE WEEK — questionnaire + report
+// ═══════════════════════════════════════════════════════════
+const QUESTIONS=[
+ {id:'ease',type:'single',q:'1. How easy was this plan to follow this week?',opts:['Very easy','Mostly easy','Mixed','Hard in places','Really hard']},
+ {id:'repeat',type:'multi',q:'2. Which meals do you want to repeat next week?',optsFromMeals:true},
+ {id:'change',type:'multi',q:'3. Which meals do you want to change next week?',optsFromMeals:true},
+ {id:'newrecipes',type:'text',q:'4. Any new recipes you want to try? (free text)'},
+ {id:'satiety',type:'single',q:'5. How did you feel — hunger, fullness, satisfaction?',opts:['Always satisfied','Mostly good','Okay','Often hungry','Hungry & unsatisfied']},
+ {id:'gym',type:'single',q:'6. How many times did you go to the gym this week?',opts:['0','1','2','3','4','5+']},
+ {id:'notes',type:'text',q:'7. Anything else I should know to plan next week?'},
+ // coach-added
+ {id:'weight',type:'number',q:'⚖️ Current weight this morning (kg)?'},
+ {id:'energy',type:'single',q:'⚡ Energy levels this week?',opts:['Great','Good','Average','Low','Drained']},
+ {id:'budget',type:'single',q:'💶 How was the grocery budget?',opts:['Under budget','On budget','A bit over','Way over']},
+ {id:'satisfaction',type:'single',q:'⭐ Overall satisfaction with the week?',opts:['1','2','3','4','5']},
+];
+let answers={};
+function openFinalize(){
+ answers={};
+ const mealNames=[...new Set(days.flatMap(d=>d.meals.filter(m=>!m.type.includes('Dessert')).map(m=>m.name)).filter(Boolean))];
+ let html=`<h2>✓ Finalize "${meta.weekName}"</h2><div class="modal-sub">Answer these so Claude can build next week. Your answers + a code will be generated to paste into chat.</div>`;
+ QUESTIONS.forEach(Q=>{
+   html+=`<div class="q-block"><div class="q-text">${Q.q}</div>`;
+   if(Q.type==='single'){
+     html+=`<div class="q-options">${Q.opts.map(o=>`<div class="q-opt" onclick="pickSingle('${Q.id}','${o}',this)"><div class="q-radio"></div>${o}</div>`).join('')}</div>`;
+   }else if(Q.type==='multi'){
+     const opts=Q.optsFromMeals?mealNames:Q.opts;
+     html+=`<div class="q-chips">${opts.map(o=>`<div class="q-chip" onclick="pickMulti('${Q.id}',this)" data-val="${esc(o)}">${o}</div>`).join('')}</div>`;
+   }else if(Q.type==='text'){
+     html+=`<textarea class="q-input" rows="2" oninput="answers['${Q.id}']=this.value" placeholder="Type here..."></textarea>`;
+   }else if(Q.type==='number'){
+     html+=`<input class="q-input" type="number" step="0.1" oninput="answers['${Q.id}']=this.value" placeholder="kg">`;
+   }
+   html+=`</div>`;
+ });
+ html+=`<div id="reportArea"></div>
+   <div class="modal-actions">
+     <button class="cancel-btn" onclick="closeModal('finalizeModal')">Cancel</button>
+     <button class="btn btn-accent" onclick="generateReport()">Generate report & code →</button>
+   </div>`;
+ document.getElementById('finalizeContent').innerHTML=html;
+ document.getElementById('finalizeModal').classList.add('open');
+}
+function pickSingle(qid,val,el){answers[qid]=val;el.parentNode.querySelectorAll('.q-opt').forEach(o=>o.classList.remove('sel'));el.classList.add('sel');}
+function pickMulti(qid,el){el.classList.toggle('sel');answers[qid]=[...el.parentNode.querySelectorAll('.q-chip.sel')].map(c=>c.dataset.val);}
+
+function generateReport(){
+ const eatenCount=days.flatMap(d=>d.meals).filter(m=>m.eaten).length;
+ const totalMeals=days.flatMap(d=>d.meals).length;
+ const adherence=totalMeals?Math.round(eatenCount/totalMeals*100)+'%':'—';
+ const avgKcal=days.length?Math.round(days.reduce((s,d)=>s+d.meals.reduce((a,m)=>a+(+m.kcal||0),0),0)/days.length):0;
+ const avgProt=days.length?Math.round(days.reduce((s,d)=>s+d.meals.reduce((a,m)=>a+(+m.prot||0),0),0)/days.length):0;
+ const lastW=weightLog.length?weightLog[weightLog.length-1].kg:(answers.weight||null);
+ const prevW=weightLog.length>1?weightLog[0].kg:null;
+ const wDelta=(lastW&&prevW)?(lastW-prevW).toFixed(1):null;
+
+ // save to history (summary row + full snapshot for the History page)
+ const histEntry={date:todayISO(),weekName:meta.weekName,weight:answers.weight||lastW,adherence,satisfaction:answers.satisfaction,gym:answers.gym,avgKcal,avgProt,energy:answers.energy,budget:answers.budget,
+   snapshot:{days:JSON.parse(JSON.stringify(days)),meta:JSON.parse(JSON.stringify(meta))}};
+ history.push(histEntry);save(SK.hist,history);
+ pushWeekSnapshot(histEntry); // also store in Firestore subcollection (if connected)
+ if(answers.weight){const t=todayISO();const ex=weightLog.find(w=>w.date===t);if(ex)ex.kg=parseFloat(answers.weight);else weightLog.push({date:t,kg:parseFloat(answers.weight)});weightLog.sort((a,b)=>a.date.localeCompare(b.date));save(SK.weight,weightLog);}
+
+ const code=btoa(unescape(encodeURIComponent(JSON.stringify({week:meta.weekName,answers,stats:{adherence,avgKcal,avgProt,weight:answers.weight||lastW,wDelta}}))));
+ const ra=document.getElementById('reportArea');
+ ra.innerHTML=`
+   <div style="background:var(--card);border-radius:12px;padding:16px;margin-top:14px;box-shadow:var(--shadow)">
+     <h2 style="font-size:1.1rem;margin-bottom:4px">📊 Week Report — ${meta.weekName}</h2>
+     <div class="report-grid">
+       <div class="report-stat"><div class="rs-num" style="color:var(--office)">${avgKcal}</div><div class="rs-label">Avg kcal/day</div></div>
+       <div class="report-stat"><div class="rs-num" style="color:#2563a8">${avgProt}g</div><div class="rs-label">Avg protein</div></div>
+       <div class="report-stat"><div class="rs-num" style="color:var(--wfh)">${adherence}</div><div class="rs-label">Adherence</div></div>
+       <div class="report-stat"><div class="rs-num">${answers.weight||lastW||'—'}</div><div class="rs-label">Weight kg</div></div>
+       ${wDelta!=null?`<div class="report-stat"><div class="rs-num" style="color:${wDelta<=0?'#2d7a5e':'#b85440'}">${wDelta>0?'+':''}${wDelta}</div><div class="rs-label">kg change</div></div>`:''}
+       <div class="report-stat"><div class="rs-num">${answers.satisfaction||'—'}/5</div><div class="rs-label">Satisfaction</div></div>
+     </div>
+     <div style="font-size:.8rem;color:var(--ink2);line-height:1.7">
+       <strong>Ease:</strong> ${answers.ease||'—'} · <strong>Satiety:</strong> ${answers.satiety||'—'} · <strong>Gym:</strong> ${answers.gym||'—'}× · <strong>Energy:</strong> ${answers.energy||'—'} · <strong>Budget:</strong> ${answers.budget||'—'}<br>
+       <strong>Repeat:</strong> ${(answers.repeat||[]).join(', ')||'—'}<br>
+       <strong>Change:</strong> ${(answers.change||[]).join(', ')||'—'}<br>
+       <strong>New recipes:</strong> ${answers.newrecipes||'—'}<br>
+       <strong>Notes:</strong> ${answers.notes||'—'}
+     </div>
+     <h4 style="font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink2);margin:14px 0 6px">📤 Copy this code & paste it to Claude in chat:</h4>
+     <textarea class="code-box" readonly onclick="this.select()">${code}</textarea>
+     <div style="font-size:.74rem;color:var(--ink3);margin-top:6px">Claude will read your calendar + these answers and send back next week's plan code to load via "📥 Load week".</div>
+   </div>`;
+ ra.scrollIntoView({behavior:'smooth'});
+ renderHistory();
+}
+
+// ═══════════════════════════════════════════════════════════
+//  IMPORT / EXPORT week
+// ═══════════════════════════════════════════════════════════
+function openImport(){document.getElementById('importModal').classList.add('open');}
+function closeModal(id){document.getElementById(id).classList.remove('open');}
+function doImport(){
+ const raw=document.getElementById('importCode').value.trim();if(!raw)return;
+ try{
+   const data=JSON.parse(decodeURIComponent(escape(atob(raw))));
+   if(data.days){days=data.days;save(SK.meals,days);}
+   if(data.grocery){grocery=data.grocery;save(SK.groc,grocery);}
+   if(data.meta){meta=Object.assign({},DEFAULT_META,data.meta);save(SK.meta,meta);}
+   if(data.tags){tags=data.tags;save(SK.tags,tags);}
+   closeModal('importModal');
+   renderMeals();renderGrocery();renderTagMgr();renderFilters();populateCatSelect();renderSuggestions();
+   alert('✓ Loaded '+(meta.weekName||'new week')+'!');
+ }catch(e){alert('Could not read that code. Make sure you pasted the full code from Claude.');}
+}
+
+// ═══════════════════════════════════════════════════════════
+//  CLOUD SYNC ENGINE (Firebase Firestore, real-time)
+// ───────────────────────────────────────────────────────────
+//  Model: one Firestore document /households/{passphrase} holds the
+//  full app state {days, grocery, meta, tags, weightLog, history}.
+//  A live onSnapshot listener updates local state + re-renders within ~1s.
+//  Conflict policy: LAST-WRITE-WINS (a newer write overwrites older state).
+//  localStorage stays as the offline cache; we reconcile on reconnect.
+// ═══════════════════════════════════════════════════════════
+let fbApp=null, fbAuth=null, fbDb=null, docRef=null, unsub=null;
+let household=localStorage.getItem('mw_household')||null;
+let applyingRemote=false;   // guard: don't echo remote updates back up
+let pushTimer=null;
+let lastLocalWrite=0;
+
+function setSync(state,label){
+  const dot=document.getElementById('syncDot'), lbl=document.getElementById('syncLabel');
+  dot.className='sync-dot '+state; lbl.textContent=label;
+}
+
+function initFirebase(){
+  if(!isConfigured){setSync('offline','Local only'); return false;}
+  try{
+    fbApp=firebase.initializeApp(firebaseConfig);
+    fbAuth=firebase.auth();
+    fbDb=firebase.firestore();
+    // offline persistence cache (lets the app work with no connection)
+    fbDb.enablePersistence({synchronizeTabs:true}).catch(()=>{});
+    setSync('syncing','Connecting…');
+    fbAuth.signInAnonymously().catch(e=>{console.warn(e);setSync('error','Auth error');});
+    fbAuth.onAuthStateChanged(u=>{
+      if(u){ if(household) attachHousehold(household); else setSync('offline','Tap to connect'); }
+    });
+    return true;
+  }catch(e){console.warn('Firebase init failed',e);setSync('error','Sync error');return false;}
+}
+
+function attachHousehold(pass){
+  if(!fbDb||!fbAuth.currentUser){return;}
+  household=pass; localStorage.setItem('mw_household',pass);
+  if(unsub)unsub();
+  docRef=fbDb.collection('households').doc(pass);
+  setSync('syncing','Syncing…');
+  unsub=docRef.onSnapshot({includeMetadataChanges:true},snap=>{
+    const fromCache=snap.metadata.fromCache;
+    if(snap.exists){
+      const d=snap.data();
+      applyingRemote=true;
+      if(d.days)   {days=d.days;        localStorage.setItem(SK.meals,JSON.stringify(days));}
+      if(d.grocery){grocery=d.grocery;  localStorage.setItem(SK.groc,JSON.stringify(grocery));}
+      if(d.meta)   {meta=Object.assign({},DEFAULT_META,d.meta); localStorage.setItem(SK.meta,JSON.stringify(meta));}
+      if(d.tags)   {tags=d.tags;        localStorage.setItem(SK.tags,JSON.stringify(tags));}
+      if(d.weightLog){weightLog=d.weightLog; localStorage.setItem(SK.weight,JSON.stringify(weightLog));}
+      if(d.history){history=d.history;  localStorage.setItem(SK.hist,JSON.stringify(history));}
+      applyingRemote=false;
+      rerenderAll();
+      setSync(fromCache?'offline':'online', fromCache?'Offline (cached)':'Synced ✓');
+    }else{
+      // first time on this passphrase → seed cloud from whatever we have locally
+      pushNow(true);
+      setSync('online','Synced ✓');
+    }
+  },err=>{console.warn(err);setSync('error','Sync error');});
+}
+
+function schedulePush(){
+  if(applyingRemote)return;            // don't re-push remote changes
+  lastLocalWrite=Date.now();
+  if(!docRef)return;                   // local-only mode
+  setSync('syncing','Saving…');
+  clearTimeout(pushTimer);
+  pushTimer=setTimeout(pushNow,700);   // debounce rapid edits
+}
+function pushNow(silent){
+  if(!docRef)return;
+  docRef.set({days,grocery,meta,tags,weightLog,history,_updated:Date.now()},{merge:true})
+    .then(()=>{if(!silent)setSync('online','Synced ✓');})
+    .catch(e=>{console.warn(e);setSync('error','Save failed');});
+}
+function pushWeekSnapshot(entry){
+  if(!docRef)return;
+  const id=(entry.weekName||entry.date).replace(/[^\w-]/g,'_')+'_'+entry.date;
+  docRef.collection('weeks').doc(id).set(entry).catch(e=>console.warn(e));
+}
+
+function openSyncInfo(){
+  const connected=!!docRef;
+  let body=`<h2>${connected?'☁️ Cloud sync is on':'🔗 Set up cloud sync'}</h2>`;
+  if(!isConfigured){
+    body+=`<div class="modal-sub">This file isn't connected to Firebase yet. It works perfectly in <b>local-only</b> mode, but to sync across phone + desktop, add your free Firebase keys at the top of the file (search the file for <code>STEP 1</code>), then host it (see the "Setup in 5 minutes" notes).</div>
+    <div class="modal-actions"><button class="btn btn-primary" onclick="closeModal('syncModal')">Got it</button></div>`;
+  }else if(connected){
+    body+=`<div class="modal-sub">Your devices are syncing through the household <b>"${household}"</b>. Open this same page on another device, tap the sync pill, and enter the same passphrase.</div>
+    <div class="modal-actions">
+      <button class="cancel-btn" onclick="switchHousehold()">Switch household</button>
+      <button class="btn btn-primary" onclick="closeModal('syncModal')">Done</button>
+    </div>`;
+  }else{
+    body+=`<div class="modal-sub">Firebase is configured. Enter a household passphrase to start syncing.</div>
+    <div class="modal-actions"><button class="btn btn-accent" onclick="closeModal('syncModal');document.getElementById('passModal').classList.add('open');document.getElementById('passInput').focus();">Enter passphrase</button></div>`;
+  }
+  document.getElementById('syncContent').innerHTML=body;
+  document.getElementById('syncModal').classList.add('open');
+}
+function switchHousehold(){closeModal('syncModal');localStorage.removeItem('mw_household');household=null;if(unsub)unsub();docRef=null;document.getElementById('passModal').classList.add('open');document.getElementById('passInput').focus();}
+function connectWithPassphrase(){
+  const p=document.getElementById('passInput').value.trim().toLowerCase().replace(/\s+/g,'-');
+  if(p.length<4){alert('Pick a passphrase of at least 4 characters.');return;}
+  closeModal('passModal');
+  if(fbAuth&&fbAuth.currentUser){attachHousehold(p);}
+  else{household=p;localStorage.setItem('mw_household',p);setSync('syncing','Connecting…');}
+}
+
+function rerenderAll(){
+  renderMeals();populateCatSelect();updateProgress();
+  if(document.getElementById('page-grocery').classList.contains('active')){renderGrocery();renderTagMgr();renderFilters();}
+  if(document.getElementById('page-progress').classList.contains('active')){renderWeightChart();renderHistory();}
+  if(document.getElementById('page-history').classList.contains('active'))renderHistoryWeeks();
+  renderSuggestions();
+}
+
+// ═══════════════════════════════════════════════════════════
+//  WEEK HISTORY (browse past finalized weeks)
+// ═══════════════════════════════════════════════════════════
+function renderHistoryWeeks(){
+  const c=document.getElementById('historyWeeks');
+  const withSnap=history.filter(h=>h.snapshot);
+  if(withSnap.length===0){c.innerHTML='<div class="empty-hint">No finalized weeks yet. Use "✓ Finalize Week" at the end of a week and it\'ll be archived here, browsable forever.</div>';return;}
+  c.innerHTML=withSnap.slice().reverse().map((h,i)=>{
+    const idx=withSnap.length-1-i;
+    const dayLines=(h.snapshot.days||[]).map(d=>{
+      const lunch=(d.meals.find(m=>/lunch/i.test(m.type))||{}).name||'';
+      const dinner=(d.meals.find(m=>/dinner/i.test(m.type))||{}).name||'';
+      return `<div class="hist-day"><b>${d.name}:</b> ${lunch}${dinner?' · '+dinner:''}</div>`;
+    }).join('');
+    return `<div class="hist-week-card">
+      <div class="hist-week-head" onclick="this.nextElementSibling.classList.toggle('open')">
+        <div class="hist-week-title">${h.snapshot.meta.weekName||h.weekName||'Week'}</div>
+        <div class="hist-week-meta">${fmtDate(h.date)} · ${h.avgKcal||'—'} kcal · ${h.adherence||'—'} · ⭐${h.satisfaction||'—'}/5</div>
+      </div>
+      <div class="hist-week-body">${dayLines}
+        <button class="btn btn-ghost" style="margin-top:10px" onclick="restoreWeek(${idx})">↩ Start a new week from this one</button>
+      </div></div>`;
+  }).join('');
+}
+function restoreWeek(idx){
+  const withSnap=history.filter(h=>h.snapshot);const h=withSnap[idx];if(!h)return;
+  if(!confirm('Load "'+(h.snapshot.meta.weekName||'this week')+'" as your current week? Checkboxes will be reset.'))return;
+  loadWeekFromSnapshot(h.snapshot,true);
+}
+
+// ═══════════════════════════════════════════════════════════
+//  START NEXT WEEK (carry structure, reset checks)
+// ═══════════════════════════════════════════════════════════
+function startNextWeek(){
+  if(!confirm('Start a fresh week from the current one? It keeps your days, meals and recurring groceries, and resets all checkboxes.'))return;
+  loadWeekFromSnapshot({days:JSON.parse(JSON.stringify(days)),meta:JSON.parse(JSON.stringify(meta))},true);
+  showPage('meals',document.querySelector('.nav-tab'));
+}
+function loadWeekFromSnapshot(snap,resetChecks){
+  days=JSON.parse(JSON.stringify(snap.days));
+  meta=Object.assign({},DEFAULT_META,snap.meta);
+  // bump week label number if it ends in a digit
+  if(/\d+$/.test(meta.weekName))meta.weekName=meta.weekName.replace(/(\d+)$/,n=>(+n+1));
+  else meta.weekName=(meta.weekName||'Week')+' (next)';
+  if(resetChecks){
+    days.forEach(d=>d.meals.forEach(m=>delete m.eaten));
+    grocery.forEach(c=>c.items.forEach(it=>{it.checked=false;it.checkedDate=null;it.autoUnchecked=null;}));
+  }
+  save(SK.meals,days);save(SK.meta,meta);save(SK.groc,grocery);
+  rerenderAll();
+}
+
+// ═══════════════════════════════════════════════════════════
+//  PATTERN SUGGESTIONS (seeded with known repeats; learns from history)
+// ═══════════════════════════════════════════════════════════
+const SEED_GROCERY_SUGGEST=['Huevos (12u)','Salmón ahumado (150g)','Ternera para guisar (600g)','Protein ice cream bars','Pechuga de pollo (500g+)'];
+const SEED_MEAL_SUGGEST=['Scrambled eggs + iced coffee','Fancy salmon salad','Curry guiso + arroz','Protein ice cream bar'];
+let suggestDismissed=localStorage.getItem('mw_suggest_dismissed')==='1';
+
+function renderSuggestions(){
+  const host=document.getElementById('suggestHost');if(!host)return;
+  if(suggestDismissed){host.innerHTML='';return;}
+  // grocery items I usually buy but aren't on the list right now
+  const present=new Set(grocery.flatMap(c=>c.items.map(i=>i.name.toLowerCase())));
+  // tally from finalized history snapshots
+  const freq={};
+  history.filter(h=>h.snapshot).forEach(h=>h.snapshot.days?.forEach(d=>d.meals.forEach(m=>{if(m.name)freq[m.name]=(freq[m.name]||0)+1;})));
+  const learnedMeals=Object.entries(freq).filter(([,n])=>n>=2).map(([n])=>n);
+  const mealSuggest=[...new Set([...learnedMeals,...SEED_MEAL_SUGGEST])].slice(0,5);
+  const missingGroc=SEED_GROCERY_SUGGEST.filter(g=>!present.has(g.toLowerCase()));
+
+  if(missingGroc.length===0 && mealSuggest.length===0){host.innerHTML='';return;}
+  host.innerHTML=`<div class="suggest-panel">
+    <button class="suggest-dismiss" onclick="dismissSuggest()">Hide</button>
+    <h4>✨ Smart suggestions</h4>
+    <div class="sp-sub">Based on what you usually buy and cook. Tap to add.</div>
+    ${missingGroc.length?`<div style="font-size:.72rem;color:var(--ink2);font-weight:600;margin-bottom:5px">Groceries you often need:</div>
+    <div class="suggest-chips" style="margin-bottom:10px">${missingGroc.map(g=>`<span class="suggest-chip" onclick="addSuggestGrocery('${g.replace(/'/g,"\\'")}')"><span class="sc-add">+</span> ${g}</span>`).join('')}</div>`:''}
+    ${mealSuggest.length?`<div style="font-size:.72rem;color:var(--ink2);font-weight:600;margin-bottom:5px">Meals you repeat:</div>
+    <div class="suggest-chips">${mealSuggest.map(m=>`<span class="suggest-chip">${m}</span>`).join('')}</div>`:''}
+  </div>`;
+}
+function addSuggestGrocery(name){
+  // add to Proteínas by default, or first category
+  const cat=grocery.find(c=>/prote/i.test(c.title))||grocery[0];
+  cat.items.push({id:uid(),name,checked:false,tags:[]});
+  save(SK.groc,grocery);renderSuggestions();
+  if(document.getElementById('page-grocery').classList.contains('active'))renderGrocery();
+}
+function dismissSuggest(){suggestDismissed=true;localStorage.setItem('mw_suggest_dismissed','1');renderSuggestions();}
+
+// ═══════════════════════════════════════════════════════════
+//  PWA service worker (enables install + offline)
+// ═══════════════════════════════════════════════════════════
+if('serviceWorker' in navigator){
+  // inline service worker via Blob so everything stays in one file
+  const swCode=`self.addEventListener('install',e=>self.skipWaiting());
+    self.addEventListener('activate',e=>self.clients.claim());
+    self.addEventListener('fetch',e=>{});`;
+  try{
+    const blob=new Blob([swCode],{type:'text/javascript'});
+    navigator.serviceWorker.register(URL.createObjectURL(blob)).catch(()=>{});
+  }catch(e){}
+}
+
+// ═══════════════════════════════════════════════════════════
+//  INIT
+// ═══════════════════════════════════════════════════════════
+runAutoUncheck();
+renderMeals();
+populateCatSelect();
+updateProgress();
+renderSuggestions();
+initFirebase();
+</script>
+</body>
+</html>
